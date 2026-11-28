@@ -51,6 +51,11 @@ in {
 
     systemd.packages = [config.programs.niri.package];
 
+    systemd.user.services.niri = {
+      restartIfChanged = false;
+      enableDefaultPath = false;
+    };
+
     xdg.portal.extraPortals = with pkgs; [
       xdg-desktop-portal-gtk
     ];
