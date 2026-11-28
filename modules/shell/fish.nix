@@ -75,7 +75,7 @@
 
       shellAliases = {
         # nixos aliases
-        collect-garbage = "sudo nix-collect-garbage --delete-older-than 7d";
+        collect-garbage = "nh clean all --keep-since 4d --keep 3";
 
         # eza listings
         ls = "eza";
