@@ -65,6 +65,7 @@
       "udev.log_priority=3"
       "amdgpu.dcdebugmask=0x10"
       "amdgpu.sg_display=0"
+      "i8042.reset"
     ];
   };
 
