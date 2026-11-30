@@ -28,7 +28,7 @@
       };
     };
 
-    environment.etc."noctalia-greeter/wallpaper.jpg".source = ./wallpapers/nixos-macchiato.jpg;
+    environment.etc."noctalia-greeter/wallpaper.png".source = ./wallpapers/sky.png;
 
     environment.systemPackages = [
       inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
