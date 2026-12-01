@@ -9,5 +9,7 @@
         };
       };
     };
+
+    programs.jjui.enable = true;
   };
 }
