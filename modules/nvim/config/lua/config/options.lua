@@ -17,7 +17,7 @@ vim.o.softtabstop = 4
 vim.o.tabstop = 4
 
 -- show diagnostics as lines under the cursor's line only
-vim.diagnostic.config({ virtual_lines = { current_line = true } })
+vim.diagnostic.config({ virtual_lines = { current_line = true }, update_in_insert = true })
 
 -- current_line diagnostics render on CursorHold, which waits updatetime (default 4000ms)
 vim.o.updatetime = 50
