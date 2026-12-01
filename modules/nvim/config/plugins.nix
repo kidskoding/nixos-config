@@ -16,24 +16,47 @@ with vimPlugins; [
   (nvim-treesitter.withPlugins (p:
     with p; [
       bash
+      c
+      c_sharp
+      cmake
+      cpp
       css
+      dockerfile
+      elm
       fennel
       fish
+      gitcommit
+      gitignore
       go
+      graphql
+      hcl
       html
+      java
       javascript
       json
+      julia
+      kotlin
+      make
       nix
+      ocaml
+      php
       python
+      regex
+      ruby
       rust
+      scala
       scss
+      sql
       svelte
+      swift
+      terraform
       toml
       tsx
       typescript
       typst
       vue
       yaml
+      zig
     ]))
   nvim-treesitter-context
   blink-cmp
