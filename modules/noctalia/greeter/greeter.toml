@@ -28,8 +28,8 @@ on_hover = "#11111b"
 [appearance.wallpaper]
 path = "/etc/noctalia-greeter/wallpaper.png"
 fill_mode = "crop"
-blur = 0.0
-tint = 0.0
+blur = 0.35
+tint = 0.4
 
 [clock]
 enabled = true
