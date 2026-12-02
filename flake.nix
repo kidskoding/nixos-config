@@ -28,7 +28,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # neovim nightly
+    # neovim nightly  !!
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
 
     # rust nightly 🦀 !!
