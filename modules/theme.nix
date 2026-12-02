@@ -26,6 +26,8 @@
       enable = true;
 
       base16Scheme = {
+        scheme = "Catppuccin Macchiato";
+
         base00 = "#24273a";
         base01 = "#363a4f";
         base02 = "#494d64";
