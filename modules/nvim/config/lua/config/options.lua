@@ -23,3 +23,11 @@ vim.diagnostic.config({ virtual_lines = { current_line = true }, update_in_inser
 vim.o.updatetime = 50
 
 vim.filetype.add({ extension = { mdx = "mdx" } })
+
+if vim.g.neovide then
+  vim.g.neovide_padding_top = 3
+  vim.g.neovide_padding_bottom = 3
+  vim.g.neovide_padding_left = 3
+  vim.g.neovide_padding_right = 3
+  vim.g.neovide_hide_mouse_when_typing = true
+end
