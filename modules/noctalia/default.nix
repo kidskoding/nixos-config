@@ -35,7 +35,7 @@
       pkgs.adwaita-icon-theme
     ];
 
-    systemd.tmpfiles.settings."10-accountsservice-avatar"."/var/lib/AccountsService/users/kidskoding"."f+".argument = "[User]\nIcon=${./avatars/starfire.jpeg}\n";
+    systemd.tmpfiles.settings."10-accountsservice-avatar"."/var/lib/AccountsService/users/kidskoding"."f+".argument = "[User]\nIcon=${./anirudh-profile.png}\n";
   };
 
   flake.homeModules.noctalia = {config, ...}: let

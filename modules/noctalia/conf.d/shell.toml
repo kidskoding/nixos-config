@@ -1,7 +1,7 @@
 [shell]
 font_family = "JetBrainsMono Nerd Font Propo"
 time_format = "{:%-I:%M %p}"
-avatar_path = "~/nixos/modules/noctalia/avatars/starfire.jpeg"
+avatar_path = "~/nixos/modules/noctalia/anirudh-profile.png"
 
 [shell.panel]
 open_near_click_control_center = true
