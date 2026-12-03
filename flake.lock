@@ -1,69 +1,5 @@
 {
   "nodes": {
-    "agent-toolkit-for-aws": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795543611,
-        "narHash": "sha256-GxazZ6HDy7JyK4zVQxhmUKo3137Gmkq2N49WES0l284=",
-        "owner": "aws",
-        "repo": "agent-toolkit-for-aws",
-        "rev": "24b0e244c91ab0c64fb3202b568236e1ec6430ad",
-        "type": "github"
-      },
-      "original": {
-        "owner": "aws",
-        "repo": "agent-toolkit-for-aws",
-        "type": "github"
-      }
-    },
-    "anikonistack": {
-      "inputs": {
-        "agent-toolkit-for-aws": "agent-toolkit-for-aws",
-        "caveman": "caveman",
-        "ckorhonen-skills": "ckorhonen-skills",
-        "claude-duet": "claude-duet",
-        "claude-plugins-official": "claude-plugins-official",
-        "cloudflare-skills": "cloudflare-skills",
-        "databricks-agent-skills": "databricks-agent-skills",
-        "emil-skills": "emil-skills",
-        "firecrawl-plugin": "firecrawl-plugin",
-        "graphify": "graphify",
-        "humanizer": "humanizer",
-        "impeccable": "impeccable",
-        "lanej-dotfiles": "lanej-dotfiles",
-        "last30days": "last30days",
-        "lemo-opuscar": "lemo-opuscar",
-        "marketingskills": "marketingskills",
-        "mattpocock-skills": "mattpocock-skills",
-        "nixpkgs": [
-          "nixpkgs"
-        ],
-        "obsidian-skills": "obsidian-skills",
-        "open-steps": "open-steps",
-        "ponytail": "ponytail",
-        "spartan": "spartan",
-        "superpowers": "superpowers",
-        "taste-skill": "taste-skill",
-        "typst-claude-skill": "typst-claude-skill",
-        "understand-anything": "understand-anything",
-        "vercel-plugin": "vercel-plugin",
-        "vercel-skills": "vercel-skills",
-        "youtube-skills": "youtube-skills"
-      },
-      "locked": {
-        "lastModified": 1795709753,
-        "narHash": "sha256-6sjWq+zjQymUmVb/uUIwI7k4+AdfeVl7yYPZCJSdxKY=",
-        "owner": "kidskoding",
-        "repo": "anikonistack",
-        "rev": "9c2848be8d02712f5d7a2260a85260e31e414eca",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kidskoding",
-        "repo": "anikonistack",
-        "type": "github"
-      }
-    },
     "aoc-cli": {
       "inputs": {
         "nixpkgs": [
@@ -221,86 +157,6 @@
         "type": "github"
       }
     },
-    "caveman": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795503441,
-        "narHash": "sha256-eQioS8/CUPiXnkTzada7pWO4cu/Ru9Hfzi6xmdULxO0=",
-        "owner": "JuliusBrussee",
-        "repo": "caveman",
-        "rev": "47c61be2d10a354f0c5cbe2b90959d24c06b16c6",
-        "type": "github"
-      },
-      "original": {
-        "owner": "JuliusBrussee",
-        "repo": "caveman",
-        "type": "github"
-      }
-    },
-    "ckorhonen-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1790395661,
-        "narHash": "sha256-DgmRj/xmC23ikjqVjkrT4hqDvA+OBiluEWGz0G7bGPo=",
-        "owner": "ckorhonen",
-        "repo": "claude-skills",
-        "rev": "947001b038d62d9993ccad69b5b8f17ca075fb52",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ckorhonen",
-        "repo": "claude-skills",
-        "type": "github"
-      }
-    },
-    "claude-duet": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1782128544,
-        "narHash": "sha256-b6YbneZmFMCWM0zQLnap/Fm6xWU5TV2y0eKRCSYrVpU=",
-        "owner": "bokuhe",
-        "repo": "claude-duet",
-        "rev": "ce03ddd1328a273e63d42c07f1fc45ad8db7f217",
-        "type": "github"
-      },
-      "original": {
-        "owner": "bokuhe",
-        "repo": "claude-duet",
-        "type": "github"
-      }
-    },
-    "claude-plugins-official": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795478020,
-        "narHash": "sha256-RgRJXQWhAUkCM0xNrJt2WVwkN47JV005CF8IK9wMZhg=",
-        "owner": "anthropics",
-        "repo": "claude-plugins-official",
-        "rev": "5cec6716767283f4675a05f5f8855b5b49c81783",
-        "type": "github"
-      },
-      "original": {
-        "owner": "anthropics",
-        "repo": "claude-plugins-official",
-        "type": "github"
-      }
-    },
-    "cloudflare-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795540212,
-        "narHash": "sha256-50afPPoq1/Xd+es0P6HOoL7U0b9oT9dxUpPgq4n3UUQ=",
-        "owner": "cloudflare",
-        "repo": "skills",
-        "rev": "ff191de7d903788eceaf516a514ae7d3b56b924a",
-        "type": "github"
-      },
-      "original": {
-        "owner": "cloudflare",
-        "repo": "skills",
-        "type": "github"
-      }
-    },
     "cromite": {
       "inputs": {
         "flake-compat": "flake-compat",
@@ -320,22 +176,6 @@
       "original": {
         "owner": "Impqxr",
         "repo": "cromite-nix-flake",
-        "type": "github"
-      }
-    },
-    "databricks-agent-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795509826,
-        "narHash": "sha256-LWVjS3VFc41qZXgLuoy2c5UJA6qrc1KGG/oCFc3JFbs=",
-        "owner": "databricks",
-        "repo": "databricks-agent-skills",
-        "rev": "ecb659cc6fb4d0b13b6303f682966fc52b001d51",
-        "type": "github"
-      },
-      "original": {
-        "owner": "databricks",
-        "repo": "databricks-agent-skills",
         "type": "github"
       }
     },
@@ -360,22 +200,6 @@
         "type": "github"
       }
     },
-    "emil-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794746570,
-        "narHash": "sha256-zZnblPcn3vvekGH4YIHMOZ2XMA3sBngwhwLBnNFpD/E=",
-        "owner": "emilkowalski",
-        "repo": "skills",
-        "rev": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "emilkowalski",
-        "repo": "skills",
-        "type": "github"
-      }
-    },
     "fenix": {
       "inputs": {
         "nixpkgs": [
@@ -394,22 +218,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "fenix",
-        "type": "github"
-      }
-    },
-    "firecrawl-plugin": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795074755,
-        "narHash": "sha256-fPjFR7qUSNMOd2B+KZp/VmyEM6A8TWRfIXK9zqUKahI=",
-        "owner": "firecrawl",
-        "repo": "firecrawl-claude-plugin",
-        "rev": "d6e42a497efafa32d5d199c2e0b58ac0a7245450",
-        "type": "github"
-      },
-      "original": {
-        "owner": "firecrawl",
-        "repo": "firecrawl-claude-plugin",
         "type": "github"
       }
     },
@@ -618,22 +426,6 @@
         "type": "gitlab"
       }
     },
-    "graphify": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795533761,
-        "narHash": "sha256-OIfTmylAkTfusSPhp3jB5wV3AcpVe6ykX6JnRtpqn/g=",
-        "owner": "Graphify-Labs",
-        "repo": "graphify",
-        "rev": "ba33a181f88b6ff675699decf4878566af851ab3",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Graphify-Labs",
-        "repo": "graphify",
-        "type": "github"
-      }
-    },
     "home-manager": {
       "inputs": {
         "nixpkgs": [
@@ -654,38 +446,6 @@
         "type": "github"
       }
     },
-    "humanizer": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795114394,
-        "narHash": "sha256-QlDk018RSGwHeLbPGQXSvtFpQTSsD+3pEVdaigTb3zQ=",
-        "owner": "blader",
-        "repo": "humanizer",
-        "rev": "a32f24407364c74c812b43c15926d638bee1e072",
-        "type": "github"
-      },
-      "original": {
-        "owner": "blader",
-        "repo": "humanizer",
-        "type": "github"
-      }
-    },
-    "impeccable": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795039099,
-        "narHash": "sha256-vtmRhNPnX974JYvn5BKXeJ1JpBusS/0O57zTPVxbJPg=",
-        "owner": "pbakaus",
-        "repo": "impeccable",
-        "rev": "b49177d32788f2dc585c42831d845dacf1ebed2c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pbakaus",
-        "repo": "impeccable",
-        "type": "github"
-      }
-    },
     "import-tree": {
       "locked": {
         "lastModified": 1788467110,
@@ -698,54 +458,6 @@
       "original": {
         "owner": "vic",
         "repo": "import-tree",
-        "type": "github"
-      }
-    },
-    "lanej-dotfiles": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795545142,
-        "narHash": "sha256-wnUZFsjR1FZq7lUTgcREldTMWh5niu43FgTJAdSi/MM=",
-        "owner": "lanej",
-        "repo": "dotfiles",
-        "rev": "92cbbf181b18e6cc7c825b618d83ff854c1c1625",
-        "type": "github"
-      },
-      "original": {
-        "owner": "lanej",
-        "repo": "dotfiles",
-        "type": "github"
-      }
-    },
-    "last30days": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795541317,
-        "narHash": "sha256-sL8TkqFF+JZ6ElQOZuTNioPvmji0DrxyIo9//RgBhJQ=",
-        "owner": "mvanhorn",
-        "repo": "last30days-skill",
-        "rev": "c7056bc2fc3e5f281c58aa3cac2c63a1886b15ed",
-        "type": "github"
-      },
-      "original": {
-        "owner": "mvanhorn",
-        "repo": "last30days-skill",
-        "type": "github"
-      }
-    },
-    "lemo-opuscar": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795409436,
-        "narHash": "sha256-AxJ7xbZUYJ6ZrFvE9Y9WvzMz/8ZRmZdS/oh3lxR7oZ8=",
-        "owner": "lemomo-ai",
-        "repo": "lemo-opuscar",
-        "rev": "8ca0dd805e214bcc1d30714cd5b9d21cc02a454b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "lemomo-ai",
-        "repo": "lemo-opuscar",
         "type": "github"
       }
     },
@@ -768,38 +480,6 @@
       "original": {
         "owner": "numtide",
         "repo": "llm-agents.nix",
-        "type": "github"
-      }
-    },
-    "marketingskills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795467655,
-        "narHash": "sha256-Jq4dyfEjV7C+6x9VLsFk7Uuo58Uy3j9CUxX30+N9hC0=",
-        "owner": "coreyhaines31",
-        "repo": "marketingskills",
-        "rev": "8fd2fcade2fd6629026e9dfe6d133b55b36968b9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "coreyhaines31",
-        "repo": "marketingskills",
-        "type": "github"
-      }
-    },
-    "mattpocock-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795531383,
-        "narHash": "sha256-kn99yoU6xzp3FydMJtiPdKz1uvUMkuIugr6xwJd1lwg=",
-        "owner": "mattpocock",
-        "repo": "skills",
-        "rev": "d65391149dbb5fe76478e76fa8d5122b2aa5a70e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "mattpocock",
-        "repo": "skills",
         "type": "github"
       }
     },
@@ -1126,57 +806,8 @@
         "type": "github"
       }
     },
-    "obsidian-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795194247,
-        "narHash": "sha256-L6qIfM2TKp+g3j0J2SxfWf5qeqahCe7+YcSOMPoePOs=",
-        "owner": "kepano",
-        "repo": "obsidian-skills",
-        "rev": "b110b2f8e9eb1f287892f937050dfd40af862cbb",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kepano",
-        "repo": "obsidian-skills",
-        "type": "github"
-      }
-    },
-    "open-steps": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794763391,
-        "narHash": "sha256-QJZJ2P5zhbvyfiYZTsrraxsQIDsDkG/yG/Vh0l5B7WQ=",
-        "owner": "kharmanskyi",
-        "repo": "open-steps",
-        "rev": "32c5a1ac065c3f06ad11082008e1e9956b526e05",
-        "type": "github"
-      },
-      "original": {
-        "owner": "kharmanskyi",
-        "repo": "open-steps",
-        "type": "github"
-      }
-    },
-    "ponytail": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795314718,
-        "narHash": "sha256-5m6JW3U6EMYUg4YVLh7nRRTWGY3shrFQ0wK0bediVFc=",
-        "owner": "DietrichGebert",
-        "repo": "ponytail",
-        "rev": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-        "type": "github"
-      },
-      "original": {
-        "owner": "DietrichGebert",
-        "repo": "ponytail",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
-        "anikonistack": "anikonistack",
         "aoc-cli": "aoc-cli",
         "artcraft-nix": "artcraft-nix",
         "catppuccin": "catppuccin",
@@ -1258,23 +889,6 @@
         "type": "github"
       }
     },
-    "spartan": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1781756977,
-        "narHash": "sha256-wiZcaWtLiGgPmNhTFrhrYb0GOdp32dXLpoaOkm0cVdE=",
-        "owner": "c0x12c",
-        "repo": "ai-toolkit",
-        "rev": "96b2c9d099f8507a95b9e43916f144594720a3c9",
-        "type": "github"
-      },
-      "original": {
-        "owner": "c0x12c",
-        "ref": "v1.27.0",
-        "repo": "ai-toolkit",
-        "type": "github"
-      }
-    },
     "stylix": {
       "inputs": {
         "base16": "base16",
@@ -1305,22 +919,6 @@
       "original": {
         "owner": "nix-community",
         "repo": "stylix",
-        "type": "github"
-      }
-    },
-    "superpowers": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1793744227,
-        "narHash": "sha256-rP5YsyGuPd9YSW/Fj3aukrq1bLuV+nwwQMK4JaZQgkI=",
-        "owner": "obra",
-        "repo": "superpowers",
-        "rev": "22f0b463e7a5e579904dd6211a520321035526f7",
-        "type": "github"
-      },
-      "original": {
-        "owner": "obra",
-        "repo": "superpowers",
         "type": "github"
       }
     },
@@ -1367,22 +965,6 @@
         "owner": "nix-systems",
         "ref": "future-26.11",
         "repo": "default",
-        "type": "github"
-      }
-    },
-    "taste-skill": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795378205,
-        "narHash": "sha256-NS6nRA3Leuc8WC6umaLvhyqIRbjTH6w3b88NcDGht4M=",
-        "owner": "Leonxlnx",
-        "repo": "taste-skill",
-        "rev": "6c0b5c78f5d31776e2210305abaa210cdc0030bf",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Leonxlnx",
-        "repo": "taste-skill",
         "type": "github"
       }
     },
@@ -1492,70 +1074,6 @@
         "type": "github"
       }
     },
-    "typst-claude-skill": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1793952756,
-        "narHash": "sha256-yAP/hixJnQDWZUOvRMa8n3+stN6dkmhO591gxyRSNzQ=",
-        "owner": "ChanMeng666",
-        "repo": "typst-claude-skill",
-        "rev": "650962d44838a6a71dffda5b913d870dc023d15b",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ChanMeng666",
-        "repo": "typst-claude-skill",
-        "type": "github"
-      }
-    },
-    "understand-anything": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795515767,
-        "narHash": "sha256-UtoxdlRABHjSLPYOkZgp1yNaniFAG3ZU031lEfLac0s=",
-        "owner": "Egonex-AI",
-        "repo": "Understand-Anything",
-        "rev": "5338971c07a560c5fb6b26d85ad348b01315e2da",
-        "type": "github"
-      },
-      "original": {
-        "owner": "Egonex-AI",
-        "repo": "Understand-Anything",
-        "type": "github"
-      }
-    },
-    "vercel-plugin": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1795543257,
-        "narHash": "sha256-wWSci1Vj8byqPoqd0nJTx3zQNBZZnWDWjkbQCIplwqk=",
-        "owner": "vercel",
-        "repo": "vercel-plugin",
-        "rev": "5e43a50cf5d4d10a02f1c20aaf634a202d3d0753",
-        "type": "github"
-      },
-      "original": {
-        "owner": "vercel",
-        "repo": "vercel-plugin",
-        "type": "github"
-      }
-    },
-    "vercel-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794877081,
-        "narHash": "sha256-Mc5DOu9W6cY5YdzN4vX6UzOICyj3U3MvhHXym6S9xd0=",
-        "owner": "vercel-labs",
-        "repo": "skills",
-        "rev": "57217cf86ba38148a57af9e90d14a4c049558330",
-        "type": "github"
-      },
-      "original": {
-        "owner": "vercel-labs",
-        "repo": "skills",
-        "type": "github"
-      }
-    },
     "xwayland-satellite-stable": {
       "flake": false,
       "locked": {
@@ -1586,22 +1104,6 @@
       "original": {
         "owner": "Supreeeme",
         "repo": "xwayland-satellite",
-        "type": "github"
-      }
-    },
-    "youtube-skills": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1789990896,
-        "narHash": "sha256-3jEgDRt5QTBrr8o+qI88ZC/1pK9jTg5nc0ZlmQ0tsvM=",
-        "owner": "ZeroPointRepo",
-        "repo": "youtube-skills",
-        "rev": "4f7994b94e7d5e250c3b51102d609992e04d5d0d",
-        "type": "github"
-      },
-      "original": {
-        "owner": "ZeroPointRepo",
-        "repo": "youtube-skills",
         "type": "github"
       }
     },

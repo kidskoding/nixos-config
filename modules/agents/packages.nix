@@ -12,6 +12,13 @@
       # codex: openai's coding agent cli !!
       inputs.llm-agents.packages.${system}.codex
 
+      # opencode: sst's open source coding agent !!
+      inputs.llm-agents.packages.${system}.opencode
+
+      # mcp servers that aren't on npm or pypi, used by ~/anikonistack/setup.sh
+      pkgs.github-mcp-server
+      pkgs.terraform-mcp-server
+
       # herdr: a terminal workspace manager for ai coding agents !!
       inputs.llm-agents.packages.${system}.herdr
 

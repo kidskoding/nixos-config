@@ -22,11 +22,6 @@
 
     # ai / coding agents ✴️ !!
     llm-agents.url = "github:numtide/llm-agents.nix";
-    anikonistack = {
-      # coding agent skills, plugins, settings
-      url = "github:kidskoding/anikonistack";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
 
     # neovim nightly  !!
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";

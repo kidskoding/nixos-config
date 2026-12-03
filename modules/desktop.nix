@@ -15,38 +15,6 @@
         postBuild = "wrapProgram $out/bin/${name} --prefix LD_LIBRARY_PATH : ${pkgs.lib.makeLibraryPath [pkgs.dbus]}";
       };
   in {
-    programs.mcp.servers = {
-      deckcraft = {
-        command = "deckcraft-cli";
-        args = ["mcp"];
-      };
-
-      filmcraft = {
-        command = "filmcraft-cli";
-        args = ["mcp"];
-      };
-
-      gridcraft = {
-        command = "gridcraft-cli";
-        args = ["mcp"];
-      };
-
-      pdfcraft = {
-        command = "pdfcraft-cli";
-        args = ["mcp" "--compact"];
-      };
-
-      soundcraft = {
-        command = "soundcraft-cli";
-        args = ["mcp"];
-      };
-
-      wordcraft = {
-        command = "wordcraft-cli";
-        args = ["mcp"];
-      };
-    };
-
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {
