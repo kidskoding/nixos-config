@@ -25,6 +25,9 @@
         "image/gif" = "qimgv.desktop";
         "image/webp" = "qimgv.desktop";
         "image/bmp" = "qimgv.desktop";
+        "video/mp4" = "vlc.desktop";
+        "video/x-matroska" = "vlc.desktop";
+        "video/webm" = "vlc.desktop";
       };
     };
 
@@ -44,6 +47,7 @@
       slack
       spotify
       teams-for-linux
+      vlc
       zathura
       zoom-us
 
