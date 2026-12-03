@@ -8,8 +8,6 @@
 in {
   home.stateVersion = "26.11";
 
-  programs.fish.shellAliases.rebuild = "/home/kidskoding/nixos/scripts/rebuild.sh";
-
   programs.nh = {
     enable = true;
     clean.enable = true;

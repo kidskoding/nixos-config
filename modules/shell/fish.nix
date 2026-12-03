@@ -76,6 +76,10 @@
       shellAliases = {
         # nixos aliases
         collect-garbage = "nh clean all --keep-since 4d --keep 3";
+        rebuild = "/home/kidskoding/nixos/scripts/rebuild.sh";
+
+        # agent aliases
+        add-skill = "/home/kidskoding/dotagents/add-skill";
 
         # eza listings
         ls = "eza";

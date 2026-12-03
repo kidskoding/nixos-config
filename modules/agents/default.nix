@@ -10,7 +10,5 @@
     home.packages = [pkgs.nodejs];
 
     home.sessionPath = ["$HOME/.bun/bin"];
-
-    programs.fish.shellAliases.add-skill = "/home/kidskoding/dotagents/add-skill";
   };
 }
