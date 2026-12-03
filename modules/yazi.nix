@@ -91,8 +91,8 @@
         }
         {
           on = ["g" "a"];
-          run = "cd ~/anikonistack";
-          desc = "Go to anikonistack";
+          run = "cd ~/dotagents";
+          desc = "Go to dotagents";
         }
       ];
     };

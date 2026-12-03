@@ -10,10 +10,6 @@ FLAKE_DIR="${FLAKE_DIR:-$HOME/nixos}"
 
 cd "$FLAKE_DIR"
 
-# pull my latest agent skills (anikonistack) from
-# github before building, so flake.lock locks the newest versions
-nix flake update anikonistack
-
 # flakes only see files that git knows about, so stage everything first!
 git add -A
 

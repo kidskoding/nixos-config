@@ -15,7 +15,7 @@
       # opencode: sst's open source coding agent !!
       inputs.llm-agents.packages.${system}.opencode
 
-      # mcp servers that aren't on npm or pypi, used by ~/anikonistack/setup.sh
+      # mcp servers that aren't on npm or pypi, used by ~/dotagents/setup.sh
       pkgs.github-mcp-server
       pkgs.terraform-mcp-server
 
