@@ -4,9 +4,9 @@ a minimal Neovim config written in Lua!
 
 plugins come from nixpkgs, listed in `plugins.nix`!
 
-![](screenshots/splash.png)
+![editing snacks.lua with the file explorer open, catppuccin macchiato](screenshots/editor.png)
 
-![](screenshots/file.png)
+![fuzzy finding files with a live preview](screenshots/picker.png)
 
 ## Requirements
 
