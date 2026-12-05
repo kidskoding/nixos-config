@@ -5,24 +5,17 @@
   outputs = {nixpkgs, ...}: let
     inherit (nixpkgs) lib;
     systems = ["x86_64-linux" "aarch64-linux" "x86_64-darwin" "aarch64-darwin"];
-    forAllSystems = f:
-      lib.genAttrs systems (system:
-        f (import nixpkgs {
-          inherit system;
-          config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) ["intelephense" "copilot-language-server"];
-        }));
   in {
-    packages = forAllSystems (pkgs: let
+    packages = lib.genAttrs systems (system: let
+      pkgs = import nixpkgs {
+        inherit system;
+        config.allowUnfreePredicate = pkg: builtins.elem (lib.getName pkg) ["intelephense" "copilot-language-server"];
+      };
+      deps = builtins.filter (lib.meta.availableOn pkgs.stdenv.hostPlatform) (import ./deps.nix pkgs);
       config = lib.fileset.toSource {
         root = ./.;
-        fileset = lib.fileset.unions [
-          ./init.lua
-          ./lua
-          ./.stylua.toml
-        ];
+        fileset = lib.fileset.unions [./init.lua ./lua ./.stylua.toml];
       };
-
-      deps = builtins.filter (lib.meta.availableOn pkgs.stdenv.hostPlatform) (import ./deps.nix pkgs);
     in {
       default = pkgs.wrapNeovimUnstable pkgs.neovim-unwrapped {
         plugins = import ./plugins.nix pkgs.vimPlugins;
