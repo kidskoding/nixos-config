@@ -14,6 +14,7 @@
       base
       shell
       stylix
+      catppuccin
 
       niri
       noctalia
