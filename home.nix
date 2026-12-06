@@ -12,6 +12,7 @@ in {
     enable = true;
     autoEnable = true;
     flavor = "macchiato";
+
     cava.transparent = true;
   };
 
