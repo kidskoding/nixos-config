@@ -49,21 +49,21 @@
 
       fonts = {
         monospace = lib.mkDefault {
-          package = pkgs.nerd-fonts.zed-mono;
-          name = "ZedMono Nerd Font Mono";
+          package = pkgs.nerd-fonts.jetbrains-mono;
+          name = "JetBrainsMono Nerd Font Mono";
         };
 
         sansSerif = lib.mkDefault {
-          package = pkgs.nerd-fonts.zed-mono;
-          name = "ZedMono Nerd Font Propo";
+          package = pkgs.nerd-fonts.jetbrains-mono;
+          name = "JetBrainsMono Nerd Font Propo";
         };
 
         serif = config.stylix.fonts.sansSerif;
         sizes = {
-          terminal = 15;
-          applications = 13;
-          desktop = 12;
-          popups = 12;
+          terminal = 14;
+          applications = 12;
+          desktop = 11;
+          popups = 11;
         };
       };
 

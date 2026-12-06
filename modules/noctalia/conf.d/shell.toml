@@ -1,5 +1,5 @@
 [shell]
-font_family = "ZedMono Nerd Font Propo"
+font_family = "JetBrainsMono Nerd Font Propo"
 time_format = "{:%-I:%M %p}"
 avatar_path = "~/nixos/modules/noctalia/anirudh-profile.png"
 
