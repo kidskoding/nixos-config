@@ -6,7 +6,7 @@ thickness = 44
 radius = 16
 padding = 12
 widget_spacing = 12
-font_scale = 1.1
+font_scale = 1.15
 background_opacity = 0.85
 compositor_blur = false
 capsule = true
@@ -38,7 +38,7 @@ pinned = ["obs", "obs_1", "obs-tray"]
 [widget.workspaces]
 capsule = false
 style = "regular"
-capsule_radius = 0
+capsule_radius = 4
 scale = 1.5
 font_weight = 700
 active_pill_size = 1
