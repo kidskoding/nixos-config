@@ -8,6 +8,13 @@
 in {
   home.stateVersion = "26.11";
 
+  catppuccin = {
+    enable = true;
+    autoEnable = true;
+    flavor = "macchiato";
+    cava.transparent = true;
+  };
+
   programs.nh = {
     enable = true;
     clean.enable = true;

@@ -11,6 +11,7 @@
     inputs.disko.nixosModules.disko
     inputs.home-manager.nixosModules.home-manager
     inputs.sops-nix.nixosModules.sops
+    inputs.catppuccin.nixosModules.catppuccin
   ];
 
   networking.hostName = "nixos";
@@ -74,10 +75,22 @@
     useUserPackages = true;
     backupFileExtension = "bak";
     extraSpecialArgs = {inherit inputs;};
+    sharedModules = [inputs.catppuccin.homeModules.catppuccin];
 
     users.kidskoding.imports = [
       inputs.self.homeModules.base
     ];
+  };
+
+  # system-level catppuccin (boot screens); user-level catppuccin lives in home.nix
+  catppuccin = {
+    enable = true;
+    autoEnable = true;
+    flavor = "macchiato";
+
+    grub.enable = true;
+    plymouth.enable = false;
+    tty.enable = false;
   };
 
   sops = {

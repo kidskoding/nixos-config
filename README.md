@@ -68,7 +68,7 @@ to see which group a file belongs to, peek at its first few lines.
 ├── home.nix            home packages and settings (homeModules.base)
 ├── modules/
 │   ├── base.nix        plugs configuration.nix and home.nix into base, lists the laptop's groups
-│   ├── dev.nix, theme.nix, …     one-file features
+│   ├── dev.nix, stylix.nix, …    one-file features
 │   ├── niri/, shell/, git/, …    bigger features: default.nix plus helper files
 │   └── settings.nix    nix settings and binary caches
 ├── templates/          flake templates for new projects

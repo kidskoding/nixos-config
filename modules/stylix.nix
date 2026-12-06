@@ -1,26 +1,11 @@
 {inputs, ...}: {
-  flake.nixosModules.theme = {
+  flake.nixosModules.stylix = {
     config,
     lib,
     pkgs,
     ...
   }: {
-    imports = [
-      inputs.stylix.nixosModules.stylix
-      inputs.catppuccin.nixosModules.catppuccin
-    ];
-
-    home-manager.sharedModules = [inputs.catppuccin.homeModules.catppuccin];
-
-    catppuccin = {
-      enable = true;
-      autoEnable = true;
-      flavor = "macchiato";
-
-      grub.enable = true;
-      plymouth.enable = false;
-      tty.enable = false;
-    };
+    imports = [inputs.stylix.nixosModules.stylix];
 
     stylix = {
       enable = true;
@@ -49,13 +34,13 @@
 
       fonts = {
         monospace = lib.mkDefault {
-          package = pkgs.nerd-fonts.zed-mono;
-          name = "ZedMono Nerd Font Mono";
+          package = pkgs.nerd-fonts.jetbrains-mono;
+          name = "JetBrainsMono Nerd Font Mono";
         };
 
         sansSerif = lib.mkDefault {
-          package = pkgs.nerd-fonts.zed-mono;
-          name = "ZedMono Nerd Font Propo";
+          package = pkgs.nerd-fonts.jetbrains-mono;
+          name = "JetBrainsMono Nerd Font Propo";
         };
 
         serif = config.stylix.fonts.sansSerif;
@@ -86,13 +71,6 @@
   };
 
   flake.homeModules.base = {
-    catppuccin = {
-      enable = true;
-      autoEnable = true;
-      flavor = "macchiato";
-      cava.transparent = true;
-    };
-
     # use catppuccin built in ports instead of stylix!
     stylix.targets = {
       cava.enable = false;

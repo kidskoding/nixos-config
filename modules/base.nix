@@ -13,7 +13,7 @@
     modules = with self.nixosModules; [
       base
       shell
-      theme
+      stylix
 
       niri
       noctalia
