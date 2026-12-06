@@ -16,7 +16,6 @@
         path = "cw0i5llc.Default Profile";
         isDefault = true;
         settings."widget.use-xdg-desktop-portal.file-picker" = 1;
-        settings."browser.display.use_document_fonts" = 0;
 
         pinsForce = true;
         pinsForceAction = "demote";
