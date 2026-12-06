@@ -20,6 +20,22 @@
         "type": "github"
       }
     },
+    "aoc-tui": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1796318312,
+        "narHash": "sha256-fIwoZN0w71wmsx8T+OpNDtzRWlfH7U+7JqQJ+eg9JKY=",
+        "owner": "craftty-org",
+        "repo": "aoc-tui",
+        "rev": "9a441a5a342dbf1281af941b4e116f469ac86b5f",
+        "type": "github"
+      },
+      "original": {
+        "owner": "craftty-org",
+        "repo": "aoc-tui",
+        "type": "github"
+      }
+    },
     "artcraft-nix": {
       "locked": {
         "lastModified": 1793739651,
@@ -809,6 +825,7 @@
     "root": {
       "inputs": {
         "aoc-cli": "aoc-cli",
+        "aoc-tui": "aoc-tui",
         "artcraft-nix": "artcraft-nix",
         "catppuccin": "catppuccin",
         "cromite": "cromite",

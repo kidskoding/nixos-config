@@ -46,9 +46,9 @@
         serif = config.stylix.fonts.sansSerif;
         sizes = {
           terminal = 14;
-          applications = 14;
-          desktop = 13;
-          popups = 13;
+          applications = 12;
+          desktop = 11;
+          popups = 11;
         };
       };
 

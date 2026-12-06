@@ -19,6 +19,11 @@
       url = "github:kidskoding/aoc-cli";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    # advent of code tui (package built from source via home.nix)
+    aoc-tui = {
+      url = "github:craftty-org/aoc-tui";
+      flake = false;
+    };
 
     # ai / coding agents ✴️ !!
     llm-agents.url = "github:numtide/llm-agents.nix";
