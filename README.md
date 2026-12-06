@@ -11,7 +11,7 @@ my nixos config that sets up my entire machine via flakes and home-manager
 [![niri](https://img.shields.io/badge/WM-niri-8aadf4?style=flat-square)](https://github.com/YaLTeR/niri)
 [![catppuccin macchiato](https://img.shields.io/badge/theme-catppuccin%20macchiato-c6a0f6?style=flat-square)](https://github.com/catppuccin/nix)
 
-![fastfetch](screenshots/thinkpad/4-fetch.png)
+![fastfetch](screenshots/thinkpad/1-fetch.png)
 
 </div>
 
@@ -21,16 +21,16 @@ my nixos config that sets up my entire machine via flakes and home-manager
 
 | | |
 |---|---|
-| ![clean desktop](screenshots/thinkpad/1-clean.png) | ![launcher](screenshots/thinkpad/2-launcher.png) |
-| clean desktop | launcher |
-| ![control center](screenshots/thinkpad/3-control-center.png) | ![myx and cava](screenshots/thinkpad/5-myx-cava.png) |
-| control center | myx and cava |
-| ![zen browser and obsidian](screenshots/thinkpad/6-zen-obsidian.png) | ![nautilus and zathura](screenshots/thinkpad/7-nautilus-zathura.png) |
-| zen browser and obsidian | nautilus and zathura |
-| ![neovim in zellij](screenshots/thinkpad/8-editor.png) | ![btop and lazygit in zellij](screenshots/thinkpad/9-btop.png) |
-| neovim in zellij | btop and lazygit in zellij |
-| ![overview](screenshots/thinkpad/10-overview.png) | |
-| overview | |
+| ![noctalia launcher over nautilus and qimgv](screenshots/thinkpad/2-launcher.png) | ![noctalia control center over zathura and desmos](screenshots/thinkpad/3-control-center.png) |
+| launcher | control center |
+| ![aoc-tui and advent of code in zen](screenshots/thinkpad/4-aoc.png) | ![math257 notes in zathura and desmos 3d in zen](screenshots/thinkpad/5-math.png) |
+| aoc-tui and advent of code | math257 notes and desmos |
+| ![obsidian with a mermaid er diagram](screenshots/thinkpad/6-obsidian.png) | ![nautilus and qimgv on the wallpapers folder](screenshots/thinkpad/7-files.png) |
+| obsidian | nautilus and qimgv |
+| ![dijkstra in neovim next to the cs225 textbook](screenshots/thinkpad/8-code.png) | ![the farmer was replaced](screenshots/thinkpad/9-game.png) |
+| neovim and the cs225 textbook | the farmer was replaced |
+| ![niri overview](screenshots/thinkpad/10-overview.png) | ![myx and the cs225 textbook in zathura](screenshots/thinkpad/11-textbook-myx.png) |
+| overview | myx and the cs225 textbook |
 
 </details>
 
