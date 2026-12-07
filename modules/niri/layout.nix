@@ -3,8 +3,13 @@
     c = config.lib.stylix.colors.withHashtag;
   in {
     programs.niri.settings.layout = {
-      gaps = 6;
-      struts.top = 3;
+      gaps = 0;
+      struts = {
+        left = 6;
+        right = 6;
+        top = 6;
+        bottom = 6;
+      };
 
       # transparent so the wallpaper in the backdrop shows through, both on
       # the desktop and between workspaces in the overview
@@ -23,7 +28,7 @@
 
       border = {
         enable = true;
-        width = 2;
+        width = 3;
         active.color = c.base0D;
         inactive.color = c.base01;
       };
