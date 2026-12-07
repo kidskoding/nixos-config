@@ -17,6 +17,8 @@
         isDefault = true;
         settings."widget.use-xdg-desktop-portal.file-picker" = 1;
         settings."toolkit.legacyUserProfileCustomizations.stylesheets" = true;
+        # pin the default: an old 0 lingers in prefs.js and forces stylix fonts on every site
+        settings."browser.display.use_document_fonts" = 1;
 
         pinsForce = true;
         pinsForceAction = "demote";
