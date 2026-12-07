@@ -1,18 +1,20 @@
 vimPlugins:
 with vimPlugins; [
-  # color themes!
+  # catppuccin for neovim 😸 !!!
   catppuccin-nvim
 
   # ui
-  lualine-nvim
-  nvim-web-devicons
   bufferline-nvim
+  lualine-nvim
   nvim-highlight-colors
+  nvim-web-devicons
   which-key-nvim
 
   # lsp, treesitter, completion, format
+  blink-cmp
+  conform-nvim
+  friendly-snippets
   nvim-lspconfig
-  trouble-nvim
   (nvim-treesitter.withPlugins (p:
     with p; [
       bash
@@ -59,46 +61,44 @@ with vimPlugins; [
       zig
     ]))
   nvim-treesitter-context
-  blink-cmp
-  friendly-snippets
-  conform-nvim
+  trouble-nvim
 
   # editor
-  nvim-autopairs
-  guess-indent-nvim
-  nvim-surround
   auto-save-nvim
+  guess-indent-nvim
+  harpoon2
+  nvim-autopairs
+  nvim-surround
+  oil-nvim
+  plenary-nvim
   rainbow_csv
   render-markdown-nvim
-  plenary-nvim
-  oil-nvim
-  harpoon2
-
-  # git, snacks
-  gitsigns-nvim
   snacks-nvim
-  todo-comments-nvim
+
+  # git
+  gitsigns-nvim
   persistence-nvim
+  todo-comments-nvim
 
   # languages
-  rustaceanvim
   crates-nvim
-  typst-preview-nvim
   obsidian-nvim
+  rustaceanvim
+  typst-preview-nvim
 
   # test
-  nvim-nio
   neotest
-  neotest-python
   neotest-golang
+  neotest-python
+  nvim-nio
 
   # database
   vim-dadbod
-  vim-dadbod-ui
   vim-dadbod-completion
+  vim-dadbod-ui
 
   # ai, misc
   claudecode-nvim
-  sidekick-nvim
   cord-nvim
+  sidekick-nvim
 ]
