@@ -24,7 +24,7 @@ require("lualine").setup({
     lualine_b = { { "branch", separator = "" }, "diff" },
     lualine_c = {
       { "filetype", icon_only = true, separator = "", padding = { left = 1, right = 0 } },
-      { "filename", path = 1 },
+      { "filename", path = 1, padding = { left = 0, right = 1 } },
     },
     lualine_x = { "lsp_status", { "diagnostics", sections = { "error", "warn" } }, "filetype" },
     lualine_y = { "selectioncount" },
