@@ -80,13 +80,15 @@ in {
     wtf
 
     inputs.aoc-cli.packages.${system}.default
-    (pkgs.rustPlatform.buildRustPackage {
+    inputs.matui.packages.${system}.default
+    inputs.toofan.packages.${system}.default
+
+    # aoc-tui: built from source !!
+    (rustPlatform.buildRustPackage {
       pname = "aoc-tui";
       version = (pkgs.lib.importTOML "${inputs.aoc-tui}/Cargo.toml").package.version;
       src = inputs.aoc-tui;
       cargoLock.lockFile = "${inputs.aoc-tui}/Cargo.lock";
     })
-    inputs.matui.packages.${system}.default
-    inputs.toofan.packages.${system}.default
   ];
 }
