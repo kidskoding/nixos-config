@@ -102,7 +102,6 @@
     };
     browseros-ai = {
       url = "github:Hill-Brandon-M/browseros-ai";
-      inputs.nixpkgs.follows = "nixpkgs";
     };
 
     # artcraft: rust clones of the original creative/office apps from adobe !!
