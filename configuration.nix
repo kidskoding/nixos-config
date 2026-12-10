@@ -190,6 +190,11 @@
   #   enableSSHSupport = true;
   # };
 
+  programs.appimage = {
+    enable = true;
+    binfmt = true;
+  };
+
   # run prebuilt binaries (uv-managed pythons, pip wheels, etc.) when necessary
   programs.nix-ld.enable = true;
 

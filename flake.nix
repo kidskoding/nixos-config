@@ -100,6 +100,10 @@
       url = "github:Impqxr/cromite-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+    browseros-ai = {
+      url = "github:Hill-Brandon-M/browseros-ai";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # artcraft: rust clones of the original creative/office apps from adobe !!
     artcraft-nix.url = "github:applicative-systems/artcraft-nix";

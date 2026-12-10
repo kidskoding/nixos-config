@@ -1,4 +1,8 @@
-{inputs, ...}: {
+{
+  inputs,
+  theme,
+  ...
+}: {
   flake.homeModules.dev-core = {
     config,
     pkgs,
@@ -11,6 +15,7 @@
     neovim = pkgs.wrapNeovimUnstable (nightly // {inherit (pkgs.neovim-unwrapped) lua;}) {
       plugins = import ./config/plugins.nix pkgs.vimPlugins;
       wrapRc = false;
+      wrapperArgs = ["--set" "NVIM_THEME" theme];
     };
   in {
     home.sessionVariables = {

@@ -88,7 +88,8 @@ right = "panel-toggle control-center calendar"
 [widget.control-center]
 capsule = true
 custom_image = "/home/kidskoding/nixos/extras/nixos-logo.png"
-custom_image_colorize = false
+custom_image_colorize = true
+icon_color = "blue"
 
 [widget.session]
 glyph = "shutdown"
