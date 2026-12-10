@@ -5,11 +5,11 @@
     home-manager.sharedModules = [inputs.catppuccin.homeModules.catppuccin];
 
     catppuccin = {
-      enable = false;
-      autoEnable = false;
+      enable = true;
+      autoEnable = true;
       flavor = "macchiato";
 
-      grub.enable = false;
+      grub.enable = true;
       plymouth.enable = false;
       tty.enable = false;
     };
@@ -17,8 +17,8 @@
 
   flake.homeModules.base = {
     catppuccin = {
-      enable = false;
-      autoEnable = false;
+      enable = true;
+      autoEnable = true;
       flavor = "macchiato";
 
       cava.transparent = true;

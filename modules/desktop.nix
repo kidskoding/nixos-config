@@ -51,6 +51,7 @@
       zathura
       zoom-us
 
+      inputs.browseros-ai.packages.${system}.default
       inputs.llm-agents.packages.${system}.claude-desktop
 
       # orca: a wonderful ade for working with many coding agents !!
