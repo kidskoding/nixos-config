@@ -1,7 +1,8 @@
 vimPlugins:
 with vimPlugins; [
-  # catppuccin for neovim 😸 !!!
+  # themes: lua/config/themes picks one by $NVIM_THEME
   catppuccin-nvim
+  gruvbox-nvim
 
   # ui
   bufferline-nvim
