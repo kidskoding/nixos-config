@@ -67,7 +67,6 @@ in {
     asciiquarium-transparent
     cbonsai
     cowsay
-    discord
     dua
     fortune
     ghostscript
