@@ -17,8 +17,7 @@
         isDefault = true;
         settings."widget.use-xdg-desktop-portal.file-picker" = 1;
         settings."toolkit.legacyUserProfileCustomizations.stylesheets" = true;
-        # 0 = ignore site fonts, so stylix fonts apply on every page (breaks icon fonts)
-        settings."browser.display.use_document_fonts" = 0;
+        settings."browser.display.use_document_fonts" = 1;
 
         pinsForce = true;
         pinsForceAction = "demote";
