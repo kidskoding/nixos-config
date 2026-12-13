@@ -1,41 +1,42 @@
-local flavor = "macchiato"
-local p = require("catppuccin.palettes").get_palette(flavor)
+-- catppuccin version kept in theme_catppuccin.lua
+local style = "moon"
 
-require("catppuccin").setup({
-  flavour = flavor,
-  no_italic = true,
+require("tokyonight").setup({
+  style = style,
+  styles = { comments = { italic = false }, keywords = { italic = false } },
 
-  custom_highlights = function(c)
-    return {
-      WinSeparator = { fg = c.base, bg = c.base },
+  on_highlights = function(hl, c)
+    hl.WinSeparator = { fg = c.bg, bg = c.bg }
 
-      -- treesitter: brackets and delimiters in plain fg
-      ["@punctuation.bracket"] = { fg = c.text },
-      ["@punctuation.delimiter"] = { fg = c.text },
+    -- treesitter: brackets and delimiters in plain fg
+    hl["@punctuation.bracket"] = { fg = c.fg }
+    hl["@punctuation.delimiter"] = { fg = c.fg }
 
-      -- trouble: match editor background
-      TroubleNormal = { link = "Normal" },
-      TroubleNormalNC = { link = "Normal" },
+    -- trouble: match editor background
+    hl.TroubleNormal = { link = "Normal" }
+    hl.TroubleNormalNC = { link = "Normal" }
 
-      -- gitsigns: untracked in teal
-      GitSignsUntracked = { fg = c.teal },
+    -- gitsigns: untracked in teal
+    hl.GitSignsUntracked = { fg = c.teal }
 
-      -- snacks dashboard menu: neutral so ferris stands out
-      SnacksDashboardIcon = { fg = c.blue },
-      SnacksDashboardDesc = { fg = c.blue },
-      SnacksDashboardKey = { fg = c.text },
-      SnacksDashboardDir = { fg = c.overlay1 },
-      SnacksDashboardTitle = { fg = c.overlay1 },
-      SnacksDashboardFerris = { fg = c.peach },
-      SnacksDashboardFerrisAlt = { fg = c.text },
-      SnacksDashboardVersion = { fg = c.surface2 },
+    -- snacks dashboard menu: neutral so ferris stands out
+    hl.SnacksDashboardIcon = { fg = c.blue }
+    hl.SnacksDashboardDesc = { fg = c.blue }
+    hl.SnacksDashboardKey = { fg = c.fg }
+    hl.SnacksDashboardDir = { fg = c.dark5 }
+    hl.SnacksDashboardTitle = { fg = c.dark5 }
+    hl.SnacksDashboardFerris = { fg = c.orange }
+    hl.SnacksDashboardFerrisAlt = { fg = c.fg }
+    hl.SnacksDashboardVersion = { fg = c.dark3 }
 
-      -- snacks picker title toggles as badges
-      SnacksPickerToggle = { fg = c.blue, bg = c.surface1, bold = true },
-    }
+    -- snacks picker title toggles as badges
+    hl.SnacksPickerToggle = { fg = c.blue, bg = c.fg_gutter, bold = true }
   end,
 })
 
-vim.cmd.colorscheme("catppuccin")
-local lualine = require("lualine.themes.catppuccin-" .. flavor)
-return { lualine = lualine, muted = p.subtext0, palette = p }
+vim.cmd.colorscheme("tokyonight")
+local c = require("tokyonight.colors").setup({ style = style })
+local lualine = require("lualine.themes.tokyonight-" .. style)
+-- catppuccin key names, read by plugins/ui.lua
+local palette = { mantle = c.bg_dark, base = c.bg, surface0 = c.bg_highlight, overlay2 = c.dark5, text = c.fg }
+return { lualine = lualine, muted = c.fg_dark, palette = palette }

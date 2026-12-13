@@ -2,6 +2,7 @@ vimPlugins:
 with vimPlugins; [
   # catppuccin for neovim 😸 !!!
   catppuccin-nvim
+  tokyonight-nvim
 
   # ui
   bufferline-nvim
