@@ -8,7 +8,6 @@
         term = "xterm-256color";
 
         font-feature = ["-calt" "-liga" "-dlig"];
-        adjust-cell-height = "7%";
 
         background-blur = false;
 
