@@ -5,6 +5,7 @@ neotest.setup({
     require("neotest-python"),
     require("rustaceanvim.neotest"),
     require("neotest-golang"),
+    require("neotest-zig"),
   },
 })
 

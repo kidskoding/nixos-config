@@ -90,6 +90,7 @@ with vimPlugins; [
   neotest
   neotest-golang
   neotest-python
+  neotest-zig
   nvim-nio
 
   # database
