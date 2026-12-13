@@ -1,4 +1,5 @@
 [theme]
 mode = "dark"
 source = "builtin"
-builtin = "Catppuccin"
+# builtin = "Catppuccin"
+builtin = "Tokyo-Night"
