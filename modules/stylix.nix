@@ -34,13 +34,13 @@
 
       fonts = {
         monospace = lib.mkDefault {
-          package = pkgs.nerd-fonts.jetbrains-mono;
-          name = "JetBrainsMono Nerd Font Mono";
+          package = pkgs.nerd-fonts.fira-code;
+          name = "Fira Code Nerd Font";
         };
 
         sansSerif = lib.mkDefault {
-          package = pkgs.nerd-fonts.jetbrains-mono;
-          name = "JetBrainsMono Nerd Font Propo";
+          package = pkgs.nerd-fonts.fira-code;
+          name = "Fira Code Nerd Font";
         };
 
         serif = config.stylix.fonts.sansSerif;

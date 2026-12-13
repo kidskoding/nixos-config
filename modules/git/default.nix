@@ -31,8 +31,12 @@
       };
 
       settings = {
-        user.name = "Anirudh Konidala";
-        user.email = "anirudhkonidala@gmail.com";
+        user = {
+          name = "Anirudh Konidala";
+          email = "anirudhkonidala@gmail.com";
+        };
+
+        core.editor = "nvim";
         init.defaultBranch = "master";
         advice.defaultBranchName = false;
 
@@ -41,31 +45,36 @@
           dshow = "!GIT_EXTERNAL_DIFF=difft git show --ext-diff";
         };
 
-        color.fileStatus = {
-          added = colors.base0B;
-          removed = colors.base08;
-          modified = colors.base0A;
-          untracked = colors.base0C;
-          renamed = colors.base0E;
-          ignored = colors.base04;
+        color = {
+          fileStatus = {
+            added = colors.base0B;
+            removed = colors.base08;
+            modified = colors.base0A;
+            untracked = colors.base0C;
+            renamed = colors.base0E;
+            ignored = colors.base04;
+          };
+
+          diff = {
+            new = status.added;
+            old = status.removed;
+          };
+
+          status = {
+            added = status.added;
+            changed = status.modified;
+            untracked = status.untracked;
+          };
         };
 
-        color.diff = {
-          new = status.added;
-          old = status.removed;
-        };
-
-        color.status = {
-          added = status.added;
-          changed = status.modified;
-          untracked = status.untracked;
-        };
-
-        core.editor = "nvim";
         push.autoSetupRemote = true;
-        fetch.prune = true;
         pull.rebase = true;
-        rebase.autoStash = true;
+        fetch.prune = true;
+
+        rebase = {
+          autoStash = true;
+          missingCommitsCheck = "warn";
+        };
       };
 
       ignores = [
