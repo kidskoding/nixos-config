@@ -25,6 +25,7 @@ vim.o.updatetime = 50
 vim.filetype.add({ extension = { mdx = "mdx" } })
 
 if vim.g.neovide then
+  vim.opt.linespace = 2
   vim.g.neovide_padding_top = 3
   vim.g.neovide_padding_bottom = 3
   vim.g.neovide_padding_left = 3
