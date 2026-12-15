@@ -18,7 +18,8 @@
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {
-        "application/pdf" = "org.pwmt.zathura-pdf-mupdf.desktop";
+        # "application/pdf" = "org.pwmt.zathura-pdf-mupdf.desktop";
+        "application/pdf" = "zen-beta.desktop";
         "inode/directory" = "yazi.desktop";
         "image/png" = "qimgv.desktop";
         "image/jpeg" = "qimgv.desktop";
