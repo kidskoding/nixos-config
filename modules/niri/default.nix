@@ -103,7 +103,7 @@ in {
       };
 
       xwayland-satellite.path =
-        lib.getExe pkgs.xwayland-satellite-unstable;
+        lib.getExe pkgs.xwayland-satellite;
 
       environment = {
         GDK_BACKEND = "wayland,x11,*";
