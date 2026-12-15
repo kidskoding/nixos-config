@@ -10,6 +10,8 @@
     # nixosBlue = "38;2;82;119;195";
     # nixosBlueLight = "38;2;126;186;228";
   in {
+    home.packages = [pkgs.durdraw];
+
     programs.fastfetch = {
       enable = true;
 

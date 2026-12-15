@@ -62,6 +62,7 @@ in {
     magic-wormhole-rs
     markitdown
     markitdown-mcp
+    pastel
     rclone
     sshfs
     asciiquarium-transparent
