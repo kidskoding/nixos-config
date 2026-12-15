@@ -78,6 +78,7 @@ in {
       slurp
       wl-clipboard
       wl-mirror
+      wtype
 
       kdePackages.qtsvg
     ];

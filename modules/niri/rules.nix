@@ -51,6 +51,19 @@
         ];
         variable-refresh-rate = true;
       }
+      {
+        matches = [
+          {
+            app-id = "^wispr-flow$";
+            title = "^(Status|Flow Status Indicator)$";
+          }
+        ];
+        open-focused = false;
+        draw-border-with-background = false;
+        focus-ring.enable = false;
+        border.enable = false;
+        shadow.enable = false;
+      }
     ];
   };
 }
