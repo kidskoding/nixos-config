@@ -936,11 +936,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1794878139,
-        "narHash": "sha256-9xj7yUarGnxo85OWcXImwjckuNtn8hKIx0l4pFoDqXg=",
+        "lastModified": 1797310440,
+        "narHash": "sha256-M7zRKeKMYsY+nDHW/KbwjIjCsyKbPUSBwrBdG/iTK60=",
         "owner": "kidskoding",
         "repo": "noctalia",
-        "rev": "6fa6b65fb9490b8e8acbefbaeaa7c60dec67926a",
+        "rev": "bf600808048ec0793b5e8f1f400b95518996cff2",
         "type": "github"
       },
       "original": {
