@@ -18,6 +18,11 @@ in {
   programs.bat.enable = true;
   programs.btop.enable = true;
   programs.cava.enable = true;
+  programs.ncspot = {
+    enable = true;
+    package = pkgs.ncspot.override {withCover = true;};
+    settings.keybindings."Space" = "playpause";
+  };
 
   # direnv: auto load / unload project-specific env variables upon `cd` / `..` respectively !!
   programs.direnv = {
@@ -51,7 +56,7 @@ in {
     basalt
     harlequin
     myx
-    ncspot
+    ueberzugpp # draws ncspot album covers
 
     # cloud
     awscli2
