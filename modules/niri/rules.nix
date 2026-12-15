@@ -26,7 +26,7 @@
       }
       {
         matches = [
-          {app-id = "^equibop$";}
+          {app-id = "^vesktop$";}
           {app-id = "^spotify$";}
         ];
         default-column-width.proportion = 1.0;
