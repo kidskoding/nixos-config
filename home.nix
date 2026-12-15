@@ -56,7 +56,6 @@ in {
     basalt
     harlequin
     myx
-    ueberzugpp # draws ncspot album covers
 
     # cloud
     awscli2
