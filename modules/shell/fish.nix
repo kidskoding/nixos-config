@@ -197,6 +197,8 @@
         # ${c.scheme} file colors, shared by ls/grep/fd and eza
         set -gx LS_COLORS "${render fileTypes}"
         set -gx EZA_COLORS "${render ezaExtra}"
+
+        devenv hook fish | source
       '';
     };
   };
