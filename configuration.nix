@@ -201,7 +201,16 @@
   programs.fuse.userAllowOther = true;
   programs.virt-manager.enable = true;
 
-  programs.steam.enable = true;
+  # steam
+  programs.steam = {
+    enable = true;
+    extraCompatPackages = with pkgs; [
+      proton-ge-bin
+    ];
+    remotePlay.openFirewall = true;
+    dedicatedServer.openFirewall = true;
+  };
+
   programs.gamescope.enable = true;
   programs.gamemode.enable = true;
 
