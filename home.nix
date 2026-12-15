@@ -51,6 +51,7 @@ in {
     basalt
     harlequin
     myx
+    ncspot
 
     # cloud
     awscli2
