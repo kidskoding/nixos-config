@@ -55,6 +55,10 @@
       tm = fg "base04"; # temp file
     };
   in {
+    home.sessionPath = [
+      "$HOME/.local/bin"
+    ];
+
     programs.eza = {
       enable = true;
       enableFishIntegration = false;
