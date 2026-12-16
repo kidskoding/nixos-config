@@ -19,6 +19,7 @@
       niri
       noctalia
       desktop
+      gaming
 
       dev
       agents

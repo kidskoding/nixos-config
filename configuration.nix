@@ -201,16 +201,6 @@
   programs.fuse.userAllowOther = true;
   programs.virt-manager.enable = true;
 
-  # steam
-  programs.steam = {
-    enable = true;
-    remotePlay.openFirewall = true;
-    dedicatedServer.openFirewall = true;
-  };
-
-  programs.gamescope.enable = true;
-  programs.gamemode.enable = true;
-
   # nautilus: trash, mounts, and settings storage
   services.gvfs.enable = true;
   programs.dconf.enable = true;
