@@ -2,6 +2,7 @@
   flake.nixosModules.gaming = {
     home-manager.sharedModules = [self.homeModules.gaming];
 
+    # steam
     programs.steam = {
       enable = true;
       remotePlay.openFirewall = true;
@@ -14,8 +15,18 @@
   };
 
   flake.homeModules.gaming = {pkgs, ...}: {
+    # minecraft
+    programs.prismlauncher = {
+      enable = true;
+
+      settings = {
+        JavaPath = "java";
+        MinMemAlloc = 512;
+        MaxMemAlloc = 4096;
+      };
+    };
+
     home.packages = with pkgs; [
-      prismlauncher
       wineWow64Packages.stable
       winetricks
 
