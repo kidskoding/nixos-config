@@ -10,9 +10,6 @@ in {
 
   home.stateVersion = "26.11";
 
-  programs.rex.enable = true;
-  services.rex.enable = true;
-
   programs.nh = {
     enable = true;
     clean.enable = true;
