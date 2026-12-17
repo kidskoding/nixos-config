@@ -7,8 +7,6 @@
   };
 
   flake.homeModules.base = {pkgs, ...}: {
-    xdg.configFile."xdg-desktop-portal-termfilechooser/config".source = ./termfilechooser.ini;
-
     programs.yazi = {
       enable = true;
       enableFishIntegration = true;

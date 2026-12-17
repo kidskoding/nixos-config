@@ -58,16 +58,7 @@ in {
 
     xdg.portal.extraPortals = with pkgs; [
       xdg-desktop-portal-gtk
-      xdg-desktop-portal-termfilechooser
     ];
-
-    xdg.portal.config.niri = {
-      default = ["gnome" "gtk"];
-      "org.freedesktop.impl.portal.Access" = "gtk";
-      "org.freedesktop.impl.portal.Notification" = "gtk";
-      "org.freedesktop.impl.portal.Secret" = "gnome-keyring";
-      "org.freedesktop.impl.portal.FileChooser" = "termfilechooser";
-    };
   };
 
   flake.homeModules.niri = {
