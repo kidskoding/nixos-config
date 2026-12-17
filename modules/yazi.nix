@@ -23,7 +23,7 @@
           sort_by = "mtime";
           sort_dir_first = true;
           linemode = "size";
-          ratio = [0 1 1];
+          ratio = [0 1 0];
         };
         preview = {
           max_width = 1000;
@@ -53,6 +53,11 @@
           on = "<Enter>";
           run = "plugin smart-enter";
           desc = "Enter the child directory, or open the file";
+        }
+        {
+          on = "<Backspace>";
+          run = "leave";
+          desc = "Back to the parent directory";
         }
         {
           on = "T";
