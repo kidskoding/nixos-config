@@ -1,7 +1,7 @@
 {...}: {
   flake.homeModules.niri = {...}: let
     terminal = "ghostty";
-    fileManager = ["nautilus" "--new-window"];
+    fileManager = [terminal "-e" "yazi"];
     noctalia = c:
       [
         "noctalia"

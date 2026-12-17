@@ -106,6 +106,12 @@
 
     # artcraft: rust clones of the original creative/office apps from adobe !!
     artcraft-nix.url = "github:applicative-systems/artcraft-nix";
+
+    # rex: the multiplexer for all work (prebuilt, unfree)
+    rex = {
+      url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs = inputs:

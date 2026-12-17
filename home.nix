@@ -6,7 +6,12 @@
 }: let
   system = pkgs.stdenv.hostPlatform.system;
 in {
+  imports = [inputs.rex.homeManagerModules.default];
+
   home.stateVersion = "26.11";
+
+  programs.rex.enable = true;
+  services.rex.enable = true;
 
   programs.nh = {
     enable = true;
@@ -18,6 +23,7 @@ in {
   programs.bat.enable = true;
   programs.btop.enable = true;
   programs.cava.enable = true;
+
   programs.ncspot = {
     enable = true;
     package = pkgs.ncspot.override {withCover = true;};
