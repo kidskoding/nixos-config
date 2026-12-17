@@ -41,6 +41,7 @@
       # applications
       anki
       doxygen_gui
+      kdePackages.kdenlive
       libreoffice
       obsidian
       popsicle
@@ -77,7 +78,7 @@
       # inputs.artcraft-nix.packages.${system}.effectcraft
 
       # filmcraft: an Adobe Premiere Pro clone written in Rust 🦀 !!
-      (craft "filmcraft")
+      # (craft "filmcraft")
 
       # gridcraft: a Microsoft Excel clone written in Rust 🦀 !!
       (craft "gridcraft")
