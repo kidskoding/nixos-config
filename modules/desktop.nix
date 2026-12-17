@@ -42,7 +42,6 @@
       anki
       doxygen_gui
       kdePackages.kdenlive
-      libreoffice
       obsidian
       popsicle
       ruffle
