@@ -87,6 +87,7 @@
           {
             type = "terminal";
             key = "│ {#33} term    {#keys}│";
+            text = ''echo "''${TERM_PROGRAM:-$TERM}''${TERM_PROGRAM_VERSION:+ $TERM_PROGRAM_VERSION}"'';
           }
           {
             type = "shell";
