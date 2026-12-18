@@ -27,6 +27,10 @@
 
     # ai / coding agents ✴️ !!
     llm-agents.url = "github:numtide/llm-agents.nix";
+    delta = {
+      url = "github:zed-industries/delta-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
 
     # neovim nightly  !!
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
