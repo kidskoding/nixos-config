@@ -21,30 +21,42 @@
     programs.zed-editor = {
       enable = true;
       extensions = [
+        # languages
+        "angular"
+        "astro"
         "comment"
-        "crates-lsp"
         "csharp"
-        "discord-presence"
+        "docker-compose"
         "dockerfile"
+        "editorconfig"
         "elm"
+        "env"
         "fish"
         "git-firefly"
         "graphql"
+        "groovy"
+        "haskell"
         "html"
+        "ini"
         "java"
         "julia"
+        "just"
         "kotlin"
+        "log"
         "lua"
+        "luau"
         "make"
-        "marksman"
         "mdx"
         "neocmake"
+        "nginx"
         "nix"
         "ocaml"
+        "perl"
         "php"
+        "prisma"
+        "proto"
         "rainbow-csv"
         "ruby"
-        "ruff"
         "scala"
         "scss"
         "sql"
@@ -52,10 +64,21 @@
         "swift"
         "terraform"
         "toml"
-        "ty"
         "typst"
         "vue"
+        "xml"
         "zig"
+
+        # language servers
+        "crates-lsp"
+        "golangci-lint"
+        "marksman"
+        "postgres-language-server"
+        "ruff"
+        "ty"
+
+        # misc
+        "discord-presence"
       ];
 
       # discord-presence uses this lsp from PATH instead of downloading its own
@@ -87,6 +110,9 @@
         outline_panel.default_width = 240;
 
         languages.Nix.language_servers = ["nixd" "!nil"];
+        languages.Go.language_servers = ["gopls" "golangci-lint"];
+        lsp.golangci-lint.initialization_options.command = ["golangci-lint" "run" "--output.json.path" "stdout" "--show-stats=false" "--output.text.path="];
+        languages.Proto.language_servers = ["protols" "!buf" "!protobuf-language-server"];
 
         agent_servers = {
           claude-acp = {

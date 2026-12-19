@@ -13,6 +13,7 @@
     self.homeModules.dev-c
     self.homeModules.dev-jvm
     self.homeModules.dev-ocaml
+    self.homeModules.dev-haskell
     self.homeModules.dev-lua
     self.homeModules.dev-docs
     self.homeModules.dev-other
@@ -27,6 +28,7 @@
   flake.nixosModules.dev-c.home-manager.sharedModules = [self.homeModules.dev-c];
   flake.nixosModules.dev-jvm.home-manager.sharedModules = [self.homeModules.dev-jvm];
   flake.nixosModules.dev-ocaml.home-manager.sharedModules = [self.homeModules.dev-ocaml];
+  flake.nixosModules.dev-haskell.home-manager.sharedModules = [self.homeModules.dev-haskell];
   flake.nixosModules.dev-lua.home-manager.sharedModules = [self.homeModules.dev-lua];
   flake.nixosModules.dev-docs.home-manager.sharedModules = [self.homeModules.dev-docs];
   flake.nixosModules.dev-other.home-manager.sharedModules = [self.homeModules.dev-other];
@@ -49,6 +51,12 @@
       yaml-language-server
       duckdb
       autotools-language-server
+      protols
+      lemminx
+      nginx-language-server
+      just-lsp
+      luau-lsp
+      postgres-language-server
     ];
   };
 
@@ -90,6 +98,8 @@
     home.packages = with pkgs; [
       go
       gopls
+      golangci-lint
+      golangci-lint-langserver
     ];
   };
 
@@ -162,6 +172,14 @@
       dune_3
       ocamlPackages.ocaml-lsp
       ocamlformat
+    ];
+  };
+
+  flake.homeModules.dev-haskell = {pkgs, ...}: {
+    home.packages = with pkgs; [
+      ghc
+      cabal-install
+      haskell-language-server
     ];
   };
 
