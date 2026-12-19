@@ -75,8 +75,6 @@
         "golangci-lint"
         "marksman"
         "postgres-language-server"
-        "ruff"
-        "ty"
 
         # misc
         "discord-presence"
@@ -127,6 +125,7 @@
           Go.language_servers = ["gopls" "golangci-lint"];
           Nix.language_servers = ["nixd" "color-lsp" "!nil"];
           Proto.language_servers = ["protols" "!buf" "!protobuf-language-server"];
+          Python.language_servers = ["ty" "!basedpyright" "..."];
         };
         lsp.golangci-lint.initialization_options.command = ["golangci-lint" "run" "--output.json.path" "stdout" "--show-stats=false" "--output.text.path="];
 
