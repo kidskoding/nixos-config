@@ -1,5 +1,13 @@
 {...}: {
-  flake.homeModules.desktop = {...}: {
+  flake.homeModules.desktop = {pkgs, ...}: {
+    home.packages = [
+      (pkgs.writeShellApplication {
+        name = "flow-icons-zed";
+        runtimeInputs = [pkgs.git pkgs.nodejs];
+        text = builtins.readFile ../../scripts/flow-icons-zed.sh;
+      })
+    ];
+
     programs.zed-editor = {
       enable = true;
       extensions = [
