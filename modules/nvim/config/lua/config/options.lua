@@ -1,3 +1,5 @@
+if vim.nonnil then vim.F.if_nil = vim.nonnil end
+
 vim.g.mapleader = " "
 
 vim.o.clipboard = "unnamedplus"
