@@ -83,7 +83,9 @@
       ];
 
       # discord-presence: uses this lsp from PATH instead of downloading its own !!
-      extraPackages = [pkgs.zed-discord-presence];
+      extraPackages = with pkgs; [
+        zed-discord-presence
+      ];
 
       userSettings = {
         buffer_font_family = config.stylix.fonts.monospace.name;

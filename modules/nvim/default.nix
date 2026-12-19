@@ -13,11 +13,6 @@
       wrapRc = false;
     };
   in {
-    home.sessionVariables = {
-      EDITOR = "nvim";
-      VISUAL = "nvim";
-    };
-
     home.packages = [neovim];
 
     xdg.configFile."nvim".source = link dir;

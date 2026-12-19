@@ -10,6 +10,11 @@ in {
 
   home.stateVersion = "26.11";
 
+  home.sessionVariables = {
+    EDITOR = "zeditor --wait";
+    VISUAL = "zeditor --wait";
+  };
+
   programs.bat.enable = true;
   programs.btop.enable = true;
   programs.cava.enable = true;

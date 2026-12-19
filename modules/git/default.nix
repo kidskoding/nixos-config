@@ -36,7 +36,6 @@
           email = "anirudhkonidala@gmail.com";
         };
 
-        core.editor = "nvim";
         init.defaultBranch = "master";
         advice.defaultBranchName = false;
 
