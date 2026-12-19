@@ -89,19 +89,13 @@
         languages.Nix.language_servers = ["nixd" "!nil"];
 
         agent_servers = {
-          "Claude Code" = {
-            type = "custom";
-            command = lib.getExe agents.claude-agent-acp;
+          claude-acp = {
+            type = "registry";
+            env.CLAUDE_CODE_EXECUTABLE = lib.getExe agents.claude-code;
           };
-          Codex = {
-            type = "custom";
-            command = lib.getExe agents.codex-acp;
-          };
-          Cursor = {
-            type = "custom";
-            command = lib.getExe agents.cursor-agent;
-            args = ["acp"];
-          };
+          codex-acp.type = "registry";
+          cursor.type = "registry";
+          gemini.type = "registry";
         };
       };
     };
