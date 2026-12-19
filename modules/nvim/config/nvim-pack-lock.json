@@ -1,0 +1,8 @@
+{
+  "plugins": {
+    "intellij-lsp.nvim": {
+      "rev": "ceed046c2e058696d20c30744bb6325cb430db3f",
+      "src": "https://github.com/JetBrains/intellij-lsp.nvim"
+    }
+  }
+}

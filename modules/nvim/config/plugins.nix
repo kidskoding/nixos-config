@@ -82,6 +82,7 @@ with vimPlugins; [
 
   # languages
   crates-nvim
+  nvim-dap
   obsidian-nvim
   rustaceanvim
   typst-preview-nvim

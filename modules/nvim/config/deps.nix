@@ -28,9 +28,9 @@ with pkgs; [
   gopls
   graphql-language-service-cli
   intelephense
-  jdt-language-server
+  # jdt-language-server
   (julia.withPackages ["LanguageServer"])
-  kotlin-language-server
+  # kotlin-language-server
   lua-language-server
   marksman
   mdx-language-server
