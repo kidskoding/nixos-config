@@ -88,6 +88,16 @@
       userSettings = {
         buffer_font_family = config.stylix.fonts.monospace.name;
         buffer_font_size = 18;
+        buffer_font_features = {
+          calt = false;
+          liga = false;
+          dlig = false;
+        };
+        terminal.font_features = {
+          calt = false;
+          liga = false;
+          dlig = false;
+        };
         ui_font_family = config.stylix.fonts.sansSerif.name;
         ui_font_size = 16;
 
