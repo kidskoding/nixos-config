@@ -17,39 +17,66 @@
     programs.zed-editor = {
       enable = true;
       extensions = [
+        "comment"
+        "crates-lsp"
         "csharp"
+        "discord-presence"
         "dockerfile"
         "elm"
         "fish"
+        "git-firefly"
         "graphql"
         "html"
         "java"
         "julia"
         "kotlin"
         "lua"
+        "make"
         "marksman"
         "mdx"
+        "neocmake"
         "nix"
         "ocaml"
         "php"
+        "rainbow-csv"
         "ruby"
         "ruff"
         "scala"
+        "scss"
         "sql"
+        "svelte"
         "swift"
         "terraform"
         "toml"
         "ty"
         "typst"
+        "vue"
         "zig"
       ];
+
+      # discord-presence uses this lsp from PATH instead of downloading its own
+      extraPackages = [pkgs.zed-discord-presence];
 
       userSettings = {
         vim_mode = true;
         icon_theme = "Flow Deep";
 
-        project_panel.dock = "left";
-        agent.threads_sidebar.position = "right";
+        autosave.after_delay.milliseconds = 1000;
+        tabs.file_icons = true;
+
+        project_panel = {
+          dock = "left";
+          default_width = 240;
+          entry_spacing = "comfortable";
+          indent_size = 20;
+        };
+        agent = {
+          threads_sidebar.position = "right";
+          dock = "right";
+        };
+        git_panel.dock = "left";
+
+        languages.Nix.language_servers = ["nixd" "!nil"];
 
         agent_servers = {
           "Claude Code" = {
