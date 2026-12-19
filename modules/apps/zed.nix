@@ -1,5 +1,6 @@
 {inputs, ...}: {
   flake.homeModules.desktop = {
+    config,
     lib,
     pkgs,
     ...
@@ -9,7 +10,10 @@
     home.packages = [
       (pkgs.writeShellApplication {
         name = "flow-icons-zed";
-        runtimeInputs = [pkgs.git pkgs.nodejs];
+        runtimeInputs = with pkgs; [
+          git
+          nodejs
+        ];
         text = builtins.readFile ../../scripts/flow-icons-zed.sh;
       })
     ];
@@ -58,6 +62,11 @@
       extraPackages = [pkgs.zed-discord-presence];
 
       userSettings = {
+        buffer_font_family = config.stylix.fonts.monospace.name;
+        buffer_font_size = 18;
+        ui_font_family = config.stylix.fonts.sansSerif.name;
+        ui_font_size = 16;
+
         vim_mode = true;
         icon_theme = "Flow Deep";
 
@@ -75,6 +84,7 @@
           dock = "right";
         };
         git_panel.dock = "left";
+        outline_panel.default_width = 240;
 
         languages.Nix.language_servers = ["nixd" "!nil"];
 
@@ -100,6 +110,9 @@
     programs.fish.shellAliases.zed = "zeditor --existing";
 
     catppuccin.zed.icons.enable = false;
-    stylix.targets.zed.colors.enable = false;
+    stylix.targets.zed = {
+      colors.enable = false;
+      fonts.enable = false;
+    };
   };
 }
