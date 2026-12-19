@@ -30,17 +30,22 @@ with vimPlugins; [
       gitignore
       go
       graphql
+      haskell
       hcl
       html
       java
       javascript
       json
       julia
+      just
       kotlin
+      luau
       make
+      nginx
       nix
       ocaml
       php
+      proto
       python
       regex
       ruby
@@ -56,6 +61,7 @@ with vimPlugins; [
       typescript
       typst
       vue
+      xml
       yaml
       zig
     ]))

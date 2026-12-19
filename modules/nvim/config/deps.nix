@@ -23,19 +23,28 @@ with pkgs; [
   dockerfile-language-server
   elmPackages.elm-language-server
   fish-lsp
+  golangci-lint
+  golangci-lint-langserver
   gopls
   graphql-language-service-cli
+  haskell-language-server
   intelephense
   # jdt-language-server
   (julia.withPackages ["LanguageServer"])
+  just-lsp
   # kotlin-language-server
+  lemminx
   lua-language-server
+  luau-lsp
   marksman
   mdx-language-server
   metals
+  nginx-language-server
   nixd
   ocamlPackages.ocaml-lsp
   omnisharp-roslyn
+  postgres-language-server
+  protols
   ruby-lsp
   rust-analyzer
   sourcekit-lsp
