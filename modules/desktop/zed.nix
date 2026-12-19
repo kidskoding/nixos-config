@@ -81,7 +81,7 @@
         "discord-presence"
       ];
 
-      # discord-presence uses this lsp from PATH instead of downloading its own
+      # discord-presence: uses this lsp from PATH instead of downloading its own !!
       extraPackages = [pkgs.zed-discord-presence];
 
       userSettings = {
@@ -126,7 +126,7 @@
       };
     };
 
-    # nixpkgs ships the cli as zeditor, since zed clashes with another package in nixpkgs
+    # zed cli: nixpkgs ships it as zeditor since zed clashes with another package, so alias it back !!
     programs.fish.shellAliases.zed = "zeditor --existing";
 
     catppuccin.zed.icons.enable = false;

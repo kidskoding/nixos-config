@@ -219,10 +219,11 @@
     SYSTEMD_SLEEP_FREEZE_USER_SESSIONS = "false";
   };
 
-  nix.gc = {
-    automatic = true;
-    dates = "weekly";
-    options = "--delete-older-than 7d";
+  programs.nh = {
+    enable = true;
+    clean.enable = true;
+    clean.extraArgs = "--keep-since 4d --keep 3";
+    flake = "/home/kidskoding/nixos";
   };
 
   # This value determines the NixOS release from which the default

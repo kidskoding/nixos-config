@@ -10,13 +10,6 @@ in {
 
   home.stateVersion = "26.11";
 
-  programs.nh = {
-    enable = true;
-    clean.enable = true;
-    clean.extraArgs = "--keep-since 4d --keep 3";
-    flake = "/home/kidskoding/nixos";
-  };
-
   programs.bat.enable = true;
   programs.btop.enable = true;
   programs.cava.enable = true;
