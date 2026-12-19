@@ -111,7 +111,7 @@
         git_panel.dock = "left";
         outline_panel.default_width = 240;
 
-        languages.Nix.language_servers = ["nixd" "!nil"];
+        languages.Nix.language_servers = ["nixd" "color-lsp" "!nil"];
         languages.Go.language_servers = ["gopls" "golangci-lint"];
         lsp.golangci-lint.initialization_options.command = ["golangci-lint" "run" "--output.json.path" "stdout" "--show-stats=false" "--output.text.path="];
         languages.Proto.language_servers = ["protols" "!buf" "!protobuf-language-server"];
