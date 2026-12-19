@@ -142,8 +142,12 @@
   };
 
   flake.homeModules.dev-jvm = {pkgs, ...}: {
+    programs.java = {
+      enable = true;
+      package = pkgs.jdk21;
+    };
+
     home.packages = with pkgs; [
-      jdk21
       gradle
       scala_3
       jdt-language-server
