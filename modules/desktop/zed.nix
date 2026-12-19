@@ -110,13 +110,15 @@
 
         project_panel = {
           dock = "left";
-          default_width = 240;
+          default_width = 320;
           entry_spacing = "comfortable";
           indent_size = 20;
         };
         agent = {
           threads_sidebar.position = "right";
           dock = "right";
+          default_width = 320;
+          flexible = false;
         };
         git_panel.dock = "left";
         outline_panel.default_width = 240;
