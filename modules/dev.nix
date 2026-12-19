@@ -54,6 +54,7 @@
       protols
       lemminx
       nginx-language-server
+      color-lsp
       just-lsp
       luau-lsp
       postgres-language-server

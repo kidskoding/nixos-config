@@ -70,6 +70,7 @@
         "zig"
 
         # language servers
+        "color-highlight"
         "crates-lsp"
         "golangci-lint"
         "marksman"
@@ -95,6 +96,7 @@
 
         autosave.after_delay.milliseconds = 1000;
         tabs.file_icons = true;
+        markdown_preview.open_markdown_files_in_preview = true;
 
         project_panel = {
           dock = "left";

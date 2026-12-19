@@ -49,7 +49,7 @@ my nixos config that sets up my entire machine via flakes and home-manager
 | **shell / bar** | [noctalia](https://github.com/noctalia-dev/noctalia) |
 | **theme** | [catppuccin/nix](https://github.com/catppuccin/nix) macchiato 🐈, with [stylix](https://github.com/nix-community/stylix) for fonts and the rest |
 | **terminal** | ghostty, fish, starship, zellij |
-| **editor** | neovim nightly ([kidskoding.nvim](https://codeberg.org/kidskoding/kidskoding.nvim)), evil-helix as backup |
+| **editor** | neovim nightly ([kidskoding.nvim](https://codeberg.org/kidskoding/kidskoding.nvim)) and zed |
 | **secrets** | [sops-nix](https://github.com/Mic92/sops-nix) 🤫 |
 | **disks** | [disko](https://github.com/nix-community/disko) |
 | **layout** | [dendritic](https://github.com/mightyiam/dendritic), with [flake-parts](https://github.com/hercules-ci/flake-parts) and [import-tree](https://github.com/vic/import-tree) |
@@ -80,7 +80,7 @@ to see which group a file belongs to, peek at its first few lines.
 | group | what's in it |
 |---|---|
 | `base` | shell, git, cli tools, theme |
-| `dev` | every language, neovim, helix (or `dev-core` plus `dev-rust`, `dev-web`, …) |
+| `dev` | every language, neovim (or `dev-core` plus `dev-rust`, `dev-web`, …) |
 | `agents` | coding agents and their config |
 | `desktop`, `niri` | gui apps, fonts, compositor, clipboard |
 

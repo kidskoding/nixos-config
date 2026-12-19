@@ -71,7 +71,7 @@
   };
 
   flake.homeModules.base = {
-    # use catppuccin built in ports instead of stylix!
+    # use catppuccin built in ports instead of stylix !!
     stylix.targets = {
       cava.enable = false;
       gnome.enable = false;
@@ -84,7 +84,6 @@
       fish.colors.enable = false;
       fzf.colors.enable = false;
       ghostty.colors.enable = false;
-      helix.colors.enable = false;
       lazygit.colors.enable = false;
       mpv.colors.enable = false;
       opencode.colors.enable = false;
