@@ -40,7 +40,6 @@ vim.lsp.enable({
   "dockerls",
   "elmls",
   "eslint",
-  "fennel_ls",
   "fish_lsp",
   "gopls",
   "graphql",

@@ -25,7 +25,6 @@ with vimPlugins; [
       css
       dockerfile
       elm
-      fennel
       fish
       gitcommit
       gitignore

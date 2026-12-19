@@ -14,7 +14,6 @@ with pkgs; [
 
   # formatters
   alejandra
-  fnlfmt
   ruff
   stylua
   typstyle
@@ -23,7 +22,6 @@ with pkgs; [
   clang-tools
   dockerfile-language-server
   elmPackages.elm-language-server
-  fennel-ls
   fish-lsp
   gopls
   graphql-language-service-cli

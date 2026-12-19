@@ -2,7 +2,6 @@ local conform = require("conform")
 
 conform.setup({
   formatters_by_ft = {
-    fennel = { "fnlfmt" },
     lua = { "stylua" },
     nix = { "alejandra" },
     python = { "ruff_organize_imports", "ruff_format" },
