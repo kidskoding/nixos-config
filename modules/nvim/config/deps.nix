@@ -29,10 +29,10 @@ with pkgs; [
   graphql-language-service-cli
   haskell-language-server
   intelephense
-  # jdt-language-server
+  jdt-language-server
   (julia.withPackages ["LanguageServer"])
   just-lsp
-  # kotlin-language-server
+  kotlin-language-server
   lemminx
   lua-language-server
   luau-lsp
