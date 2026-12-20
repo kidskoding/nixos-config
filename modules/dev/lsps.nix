@@ -31,7 +31,7 @@
       postgres-language-server # postgres-language-server: postgres sql
       protols # protols: protobuf (.proto)
       ruby-lsp # ruby-lsp: ruby
-      # sourcekit-lsp # sourcekit-lsp: swift
+      sourcekit-lsp # sourcekit-lsp: swift
       sqls # sqls: sql
       syntaqlite # syntaqlite: sqlite sql
       taplo # taplo: toml

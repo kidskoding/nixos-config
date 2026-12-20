@@ -11,7 +11,7 @@
     home.packages = with pkgs; [
       # c / c++ ⚙️ !!
       bear # bear: records a build into compile_commands.json for clangd
-      clang-tools # clang-tools: clangd language server, clang-format and clang-tidy
+      (lib.hiPrio clang-tools) # clang-tools: clangd language server, clang-format and clang-tidy
       cmake # cmake: generates build files for c / c++ projects
       libtool # libtool: builds shared libraries for autotools projects
       xmake # xmake: lua-based build tool and package manager
@@ -109,8 +109,8 @@
       shellcheck # shell 🐚 !!
 
       # swift 🐦 !!
-      # swift
-      # swiftpm
+      swift
+      swiftpm
 
       zig # zig  !!
     ];
