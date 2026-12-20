@@ -22,10 +22,6 @@ in {
     "$HOME/.bun/bin" # (for binaries installed via `bun add -g`)
   ];
 
-  programs.bat.enable = true;
-  programs.btop.enable = true;
-  programs.cava.enable = true;
-
   # ncspot: a spotify tui 🎧 !!
   programs.ncspot = {
     enable = true;
@@ -44,6 +40,13 @@ in {
     enable = true;
     settings.updates.auto_update = true;
   };
+
+  # additional cli essentials
+  # (configured via home-manager so it can control the themeing via
+  # catppuccin/nix)
+  programs.bat.enable = true;
+  programs.btop.enable = true;
+  programs.cava.enable = true;
 
   home.packages = with pkgs; [
     # essential user tools 🧰 !!

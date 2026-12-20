@@ -9,6 +9,8 @@
       harlequin # sql ide for the terminal
       markitdown # converts files to markdown
       mermaid-cli # renders mermaid diagrams
+      mongosh # mongodb shell
+      vi-mongo # mongodb tui
       postgresql # postgres
       sqlite # sqlite
       sshfs # mounts remote servers as local folders

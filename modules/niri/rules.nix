@@ -21,10 +21,6 @@
         };
       }
       {
-        matches = [{is-active = false;}];
-        opacity = 0.95;
-      }
-      {
         matches = [
           {app-id = "^vesktop$";}
           {app-id = "^spotify$";}

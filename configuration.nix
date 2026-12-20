@@ -32,6 +32,8 @@
     };
   };
 
+  nixpkgs.config.allowUnfree = true;
+
   boot = {
     loader = {
       grub.enable = true;
@@ -107,8 +109,10 @@
     powerOnBoot = true;
   };
 
-  services.upower.enable = true;
-  services.upower.criticalPowerAction = "Hibernate";
+  services.upower = {
+    enable = true;
+    criticalPowerAction = "Hibernate";
+  };
   services.power-profiles-daemon.enable = true;
 
   systemd.tmpfiles.rules = [
@@ -129,6 +133,7 @@
     HandlePowerKey = "poweroff";
   };
 
+  # virtual machines config
   virtualisation.vmVariant = {
     users.users.kidskoding.initialPassword = "test";
 
@@ -154,14 +159,25 @@
     };
   };
 
+  # docker
   virtualisation.docker = {
     enable = true;
     storageDriver = "btrfs";
   };
-
   virtualisation.libvirtd.enable = true;
 
-  nixpkgs.config.allowUnfree = true;
+  # postgres
+  services.postgresql = {
+    enable = true;
+    ensureDatabases = ["kidskoding"];
+    ensureUsers = [
+      {
+        name = "kidskoding";
+        ensureDBOwnership = true;
+        ensureClauses.superuser = true;
+      }
+    ];
+  };
 
   environment.systemPackages = with pkgs; [
     efibootmgr
@@ -183,14 +199,7 @@
     gnumake
   ];
 
-  # Some programs need SUID wrappers, can be configured further or are
-  # started in user sessions.
-  # programs.mtr.enable = true;
-  # programs.gnupg.agent = {
-  #   enable = true;
-  #   enableSSHSupport = true;
-  # };
-
+  # appimage: runs .AppImage apps directly on NixOS
   programs.appimage = {
     enable = true;
     binfmt = true;
@@ -199,10 +208,14 @@
   # run prebuilt binaries (uv-managed pythons, pip wheels, etc.) when necessary
   programs.nix-ld.enable = true;
 
+  # file system in userspace (fuse): mounts remote/cloud storage (like sshfs or rclone) as local virtual drives
+  # (shared via allow_other)
   programs.fuse.userAllowOther = true;
+  # virtual machine manager: desktop app for creating and running vms (works with libvirtd)
   programs.virt-manager.enable = true;
 
-  # nautilus: trash, mounts, and settings storage
+  # enables virtual filesystems (USB, network shares, trash)
+  # in nautilus and saves app settings
   services.gvfs.enable = true;
   programs.dconf.enable = true;
 
@@ -220,6 +233,7 @@
     SYSTEMD_SLEEP_FREEZE_USER_SESSIONS = "false";
   };
 
+  # nh: "yet another nix helper" !!
   programs.nh = {
     enable = true;
     clean.enable = true;
