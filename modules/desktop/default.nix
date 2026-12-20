@@ -55,10 +55,10 @@
       inputs.browseros-ai.packages.${system}.default
       inputs.llm-agents.packages.${system}.claude-desktop
 
-      # orca: a wonderful ade for working with many coding agents !!
+      # orca: a wonderful ade for working with many coding agents 🐋 !!
       inputs.llm-agents.packages.${system}.orca
 
-      # hermes agent: the desktop version of hermes agent, another very awesome open source and self improving agentic tool !!
+      # hermes agent: the desktop version of hermes agent, another very awesome open source and self improving agentic tool 🪽 !!
       inputs.llm-agents.packages.${system}.hermes-desktop # hermes-agent desktop!
 
       # ----------------------------------------------------------------------------------------------------------------------------

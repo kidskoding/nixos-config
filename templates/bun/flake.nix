@@ -26,7 +26,8 @@
       ];
 
       shellHook = ''
-        [ -d .git ] || git init -q
+        [ -f package.json ] || bun init -y
+
 
         if [ ! -f bun.lock ]; then
           bun install
@@ -38,6 +39,7 @@
 
         if [ ! -f bun.nix ] || [ bun.lock -nt bun.nix ]; then
           bun2nix -o bun.nix
+          git add -N bun.nix
         fi
       '';
     };

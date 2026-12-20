@@ -40,7 +40,7 @@ in {
       }
     ];
 
-    # niri!!!
+    # niri 🪟 !!!
     nixpkgs.overlays = overlays;
 
     programs.niri = {

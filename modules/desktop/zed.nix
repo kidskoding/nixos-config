@@ -32,7 +32,6 @@
         "elm"
         "env"
         "fish"
-        "git-firefly"
         "graphql"
         "groovy"
         "haskell"
@@ -77,10 +76,11 @@
         "postgres-language-server"
 
         # misc
+        "git-firefly"
         "discord-presence"
       ];
 
-      # discord-presence: uses this lsp from PATH instead of downloading its own !!
+      # discord-presence: uses this lsp from PATH instead of downloading its own 🎮 !!
       extraPackages = with pkgs; [
         zed-discord-presence
       ];
@@ -106,7 +106,7 @@
 
         autosave.after_delay.milliseconds = 1000;
         tabs.file_icons = true;
-        markdown_preview.open_markdown_files_in_preview = true;
+        markdown_preview.open_markdown_files_in_preview = false;
 
         project_panel = {
           dock = "left";
@@ -142,9 +142,6 @@
         };
       };
     };
-
-    # zed cli: nixpkgs ships it as zeditor since zed clashes with another package, so alias it back !!
-    programs.fish.shellAliases.zed = "zeditor --existing";
 
     catppuccin.zed.icons.enable = false;
     stylix.targets.zed = {

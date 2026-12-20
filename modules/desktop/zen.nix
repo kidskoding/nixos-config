@@ -23,7 +23,7 @@
         pinsForceAction = "demote";
 
         pins = {
-          # space 1 (anirudh) essentials !!
+          # space 1 (anirudh) essentials 🏠 !!
           "nixos packages" = {
             id = "d0185d55-6840-4fed-989a-63b8ed6dea40";
             url = "https://search.nixos.org/packages";
@@ -91,7 +91,7 @@
             isEssential = true;
           };
 
-          # space 2 (ak123 - anirudh uiuc) essentials !!
+          # space 2 (ak123 - anirudh uiuc) essentials 🎓 !!
           "outlook" = {
             id = "3725d2f8-7fa8-449d-894e-d506935e3f6c";
             url = "https://outlook.cloud.microsoft/mail/";
@@ -156,7 +156,7 @@
             isEssential = true;
           };
 
-          # space 3 (agentic ai @ uiuc) essentials !!
+          # space 3 (agentic ai @ uiuc) essentials 🤖 !!
           "agentic ai github" = {
             id = "0cbaabce-101f-42c8-a065-f5708499da81";
             url = "https://github.com/Agentic-AI-UIUC/";

@@ -21,22 +21,8 @@
     };
 
     devShells.${system}.default = craneLib.devShell {
-      packages = with pkgs; [
-        bacon
-        cargo-chef
-        cargo-generate
-        cargo-info
-        cargo-lambda
-        cargo-seek
-        irust
-        rusty-man
-        trunk
-        wasm-pack
-
-        rust-analyzer
-      ];
-
       shellHook = ''
+        [ -f Cargo.toml ] || cargo init
         [ -f Cargo.lock ] || cargo generate-lockfile
       '';
     };

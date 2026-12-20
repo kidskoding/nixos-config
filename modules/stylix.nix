@@ -71,7 +71,7 @@
   };
 
   flake.homeModules.base = {
-    # use catppuccin built in ports instead of stylix !!
+    # use catppuccin built in ports instead of stylix 🐈 !!
     stylix.targets = {
       cava.enable = false;
       gnome.enable = false;

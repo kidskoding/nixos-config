@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="extras/nixos-logo.png" alt="nixos logo" width="160">
+<img src="extras/nixos-catppuccin-logo.png" alt="nixos logo" width="160">
 
 # nixos-config
 
@@ -112,17 +112,19 @@ ci checks formatting with alejandra and taplo, then evaluates the thinkpad.
 starting points for new projects! each one builds the project with nix
 straight from its lockfile.
 
-| template | language | lockfile |
+| template | builds with | lockfile |
 |---|---|---|
-| `crane` | rust | `Cargo.lock` |
-| `gomod2nix` | go | `go.sum` |
-| `uv2nix` | python | `uv.lock` |
-| `bun2nix` | bun | `bun.lock` |
-| `pnpm2nix` | pnpm | `pnpm-lock.yaml` |
-| `bundix` | ruby | `Gemfile.lock` |
-| `gradle2nix` | gradle | `gradle.lock` |
-| `elm2nix` | elm | `elm.json` |
+| `bun` | bun2nix | `bun.lock` |
+| `elm` | elm2nix | `elm.json` |
+| `go` | gomod2nix | `go.sum` |
+| `gradle` | gradle2nix | `gradle.lock` |
+| `pnpm` | pnpm | `pnpm-lock.yaml` |
+| `python` | uv2nix | `uv.lock` |
+| `rails` | bundix + devenv (postgres) | `Gemfile.lock` |
+| `rust` | crane | `Cargo.lock` |
+| `zig` | zig2nix | `build.zig.zon` |
 
 ```sh
-nix flake init -t git+https://codeberg.org/kidskoding/nixos-config#crane
+nix flake init -t git+https://codeberg.org/kidskoding/nixos-config#rust
+direnv allow
 ```

@@ -1,43 +1,48 @@
 {...}: {
   flake.templates = {
-    uv2nix = {
-      path = ../templates/uv2nix;
-      description = "python project built from uv.lock";
+    bun = {
+      path = ../templates/bun;
+      description = "bun project built from bun.lock (bun2nix)";
     };
 
-    bun2nix = {
-      path = ../templates/bun2nix;
-      description = "bun project built from bun.lock";
+    elm = {
+      path = ../templates/elm;
+      description = "elm project built from elm.json (elm2nix)";
     };
 
-    pnpm2nix = {
-      path = ../templates/pnpm2nix;
-      description = "pnpm project built from pnpm-lock.yaml";
+    go = {
+      path = ../templates/go;
+      description = "go project built from go.sum (gomod2nix)";
     };
 
-    crane = {
-      path = ../templates/crane;
-      description = "rust project built from Cargo.lock";
+    gradle = {
+      path = ../templates/gradle;
+      description = "gradle project built from gradle.lock (gradle2nix)";
     };
 
-    bundix = {
-      path = ../templates/bundix;
-      description = "ruby project built from Gemfile.lock";
+    pnpm = {
+      path = ../templates/pnpm;
+      description = "pnpm project built from pnpm-lock.yaml (pnpm2nix)";
     };
 
-    gomod2nix = {
-      path = ../templates/gomod2nix;
-      description = "go project built from go.sum";
+    python = {
+      path = ../templates/python;
+      description = "python project built from uv.lock (uv2nix)";
     };
 
-    elm2nix = {
-      path = ../templates/elm2nix;
-      description = "elm project built from elm.json";
+    rails = {
+      path = ../templates/rails;
+      description = "rails + postgres project built from Gemfile.lock (bundix, devenv)";
     };
 
-    gradle2nix = {
-      path = ../templates/gradle2nix;
-      description = "gradle project built from gradle.lock";
+    rust = {
+      path = ../templates/rust;
+      description = "rust project built from Cargo.lock (crane)";
+    };
+
+    zig = {
+      path = ../templates/zig;
+      description = "zig project built from build.zig.zon (zig2nix)";
     };
   };
 }

@@ -34,7 +34,6 @@
       };
 
       shellHook = ''
-        [ -d .git ] || git init -q
 
         if ! ls settings.gradle* build.gradle* >/dev/null 2>&1; then
           gradle init --use-defaults --overwrite --type kotlin-application --dsl kotlin
@@ -42,6 +41,7 @@
 
         if [ ! -f gradle.lock ] || find . -maxdepth 2 -type f \( -name '*.gradle' -o -name '*.gradle.kts' -o -name libs.versions.toml \) -newer gradle.lock | grep -q .; then
           gradle2nix
+          git add -N gradle.lock
         fi
       '';
     };

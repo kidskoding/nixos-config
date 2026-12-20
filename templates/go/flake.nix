@@ -23,23 +23,14 @@
       packages = with pkgs; [
         go
         gomod2nix
-
-        air
-        delve
-        golangci-lint
-        gomodifytags
-        gopls
-        gore
-        gotests
-        gotools
       ];
 
       shellHook = ''
-        [ -d .git ] || git init -q
         [ -f go.mod ] || go mod init "$(basename "$PWD")"
 
         if [ ! -f gomod2nix.toml ] || [ go.mod -nt gomod2nix.toml ] || [ go.sum -nt gomod2nix.toml ]; then
           gomod2nix generate
+          git add -N gomod2nix.toml
         fi
       '';
     };

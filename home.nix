@@ -1,4 +1,4 @@
-# user level configuration via home manager
+# user level configuration (via home manager)
 {
   inputs,
   pkgs,
@@ -6,39 +6,47 @@
 }: let
   system = pkgs.stdenv.hostPlatform.system;
 in {
-  imports = [inputs.rex.homeManagerModules.default];
-
-  home.stateVersion = "26.11";
-
   home.sessionVariables = {
     EDITOR = "zeditor --wait";
     VISUAL = "zeditor --wait";
+    TSDK = "${pkgs.typescript_5}/lib/node_modules/typescript/lib";
+    # use old way for initializing projects with uv!
+    UV_NO_PROJECT = 1;
   };
+
+  # adds installed binaries to PATH
+  home.sessionPath = [
+    "$HOME/.local/bin" # (for binaries installed via `uv tool install`, `pipx`, etc.)
+    "$HOME/.cargo/bin" # (for binaries installed via `cargo install` / `cargo binstall`)
+    "$HOME/go/bin" # (for binaries installed via `go install`)
+    "$HOME/.bun/bin" # (for binaries installed via `bun add -g`)
+  ];
 
   programs.bat.enable = true;
   programs.btop.enable = true;
   programs.cava.enable = true;
 
+  # ncspot: a spotify tui 🎧 !!
   programs.ncspot = {
     enable = true;
     package = pkgs.ncspot.override {withCover = true;};
     settings.keybindings."Space" = "playpause";
   };
 
-  # direnv: auto load / unload project-specific env variables upon `cd` / `..` respectively !!
+  # direnv: auto load / unload project-specific env variables upon `cd` / `..` respectively 📂 !!
   programs.direnv = {
     enable = true;
     nix-direnv.enable = true;
   };
 
-  # tealdeer: a fast tldr client !!
+  # tealdeer: a fast tldr client 📖 !!
   programs.tealdeer = {
     enable = true;
     settings.updates.auto_update = true;
   };
 
   home.packages = with pkgs; [
-    # additional user system tools
+    # essential user tools 🧰 !!
     p7zip
     fd
     ffmpeg
@@ -53,44 +61,35 @@ in {
     websocat
     zoxide
 
-    # terminal apps
+    # tui / cli tools 🖥️ !!
     basalt
-    harlequin
-    myx
-
-    # cloud
-    awscli2
-    databricks-cli
-    terraform
-
-    # misc
-    stripe-cli
-    magic-wormhole-rs
-    markitdown
-    markitdown-mcp
-    pastel
-    rclone
-    sshfs
-    asciiquarium-transparent
-    cbonsai
-    cowsay
     dua
-    fortune
-    ghostscript
     gum
-    mermaid-cli
-    pipes
+    myx
+    pastel
     presenterm
     tickrs
     timr-tui
-    tty-clock
     wtf
+
+    # files 📁 !!
+    ghostscript
+    magic-wormhole-rs
+    rclone
+
+    # fun 🎉 !!
+    asciiquarium-transparent
+    cbonsai
+    cowsay
+    fortune
+    pipes
+    tty-clock
 
     inputs.aoc-cli.packages.${system}.default
     inputs.matui.packages.${system}.default
     inputs.toofan.packages.${system}.default
 
-    # aoc-tui: built from source !!
+    # aoc-tui: built from source 🎄 !!
     (rustPlatform.buildRustPackage {
       pname = "aoc-tui";
       version = (pkgs.lib.importTOML "${inputs.aoc-tui}/Cargo.toml").package.version;
@@ -98,4 +97,6 @@ in {
       cargoLock.lockFile = "${inputs.aoc-tui}/Cargo.lock";
     })
   ];
+
+  home.stateVersion = "26.11";
 }

@@ -55,10 +55,6 @@
       tm = fg "base04"; # temp file
     };
   in {
-    home.sessionPath = [
-      "$HOME/.local/bin"
-    ];
-
     programs.eza = {
       enable = true;
       enableFishIntegration = false;
@@ -84,6 +80,9 @@
 
         # agent aliases
         add-skill = "/home/kidskoding/dotagents/add-skill";
+
+        # zed cli: nixpkgs ships it as zeditor since zed clashes with another package, so alias it back ✏️ !!
+        zed = "zeditor --existing";
 
         # eza listings
         ls = "eza";
@@ -117,6 +116,7 @@
         ff = "fastfetch";
         man = "tldr";
         timer = "timr-tui";
+
         vim = "nvim";
         vi = "nvim";
       };

@@ -4,11 +4,7 @@
     sops.secrets."firecrawl/api_key".owner = "kidskoding";
   };
 
-  flake.homeModules.agents = {pkgs, ...}: {
+  flake.homeModules.agents = {
     xdg.configFile."herdr/config.toml".source = ./herdr/config.toml;
-
-    home.packages = [pkgs.nodejs];
-
-    home.sessionPath = ["$HOME/.bun/bin"];
   };
 }

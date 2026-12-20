@@ -18,7 +18,8 @@
       ];
 
       shellHook = ''
-        [ -d .git ] || git init -q
+        [ -f package.json ] || pnpm init
+
 
         if [ ! -f pnpm-lock.yaml ]; then
           pnpm install

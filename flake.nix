@@ -4,13 +4,13 @@
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
 
-    # home manager !!
+    # home manager 🏠 !!
     home-manager = {
       url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # dendriticness !!
+    # dendriticness 🌳 !!
     flake-parts.url = "github:hercules-ci/flake-parts";
     import-tree.url = "github:vic/import-tree";
 
@@ -47,7 +47,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # niri: an amazing 1D scrolling compositor for wayland !!
+    # niri: an amazing 1D scrolling compositor for wayland 📜 !!
     niri.url = "github:sodiboo/niri-flake";
 
     # noctalia: the noctalia family 🌙 !!
@@ -72,7 +72,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # disko: declarative disk layout !!
+    # disko: declarative disk layout 💽 !!
     disko = {
       url = "github:nix-community/disko/latest";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -108,14 +108,8 @@
       url = "github:Hill-Brandon-M/browseros-ai";
     };
 
-    # artcraft: rust clones of the original creative/office apps from adobe !!
+    # artcraft: rust clones of the original creative/office apps from adobe 🎨 !!
     artcraft-nix.url = "github:applicative-systems/artcraft-nix";
-
-    # rex: the multiplexer for all work (prebuilt, unfree)
-    rex = {
-      url = "https://pkgs.superlogical.com/rex/nix/stable.tar.gz";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
   };
 
   outputs = inputs:

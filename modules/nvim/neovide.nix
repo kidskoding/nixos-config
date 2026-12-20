@@ -1,5 +1,5 @@
 {...}: {
-  flake.homeModules.dev-core = {config, ...}: {
+  flake.homeModules.dev = {config, ...}: {
     programs.neovide = {
       enable = true;
       settings = {

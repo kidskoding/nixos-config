@@ -16,20 +16,18 @@
         [pkgs.elm2nix]
         ++ (with pkgs.elmPackages; [
           elm
-          elm-format
           elm-json
-          elm-language-server
           elm-review
           elm-test
         ]);
 
       shellHook = ''
-        [ -d .git ] || git init -q
         [ -f elm.json ] || yes | elm init
 
         if [ ! -f elm-srcs.nix ] || [ elm.json -nt elm-srcs.nix ]; then
           elm2nix convert > elm-srcs.nix
           elm2nix snapshot
+          git add -N elm-srcs.nix registry.dat
         fi
       '';
     };

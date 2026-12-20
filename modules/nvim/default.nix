@@ -1,5 +1,5 @@
 {inputs, ...}: {
-  flake.homeModules.dev-core = {
+  flake.homeModules.dev = {
     config,
     pkgs,
     ...

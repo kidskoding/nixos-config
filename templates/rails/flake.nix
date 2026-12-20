@@ -1,5 +1,5 @@
 {
-  description = "ruby project built from Gemfile.lock";
+  description = "rails + postgres project built from Gemfile.lock";
 
   inputs = {
     nixpkgs.url = "github:nixos/nixpkgs/nixos-unstable";
@@ -52,6 +52,7 @@
               # bundix does not know the `windows` platform alias and crashes on
               # deps restricted to it; tzinfo-data is windows-only anyway
               sed -i -e '/tzinfo-data/d' -e 's/, platforms: %i\[[^]]*\]//' Gemfile
+              echo /.nix-gems >> .gitignore
             fi
 
             # bundix cannot fetch platform-specific gems (nokogiri-x86_64-linux),
@@ -59,7 +60,7 @@
             if [ ! -f gemset.nix ]; then
               echo "no gemset.nix, generating from Gemfile..."
               bundle config set --local force_ruby_platform true
-              bundle lock && bundix && echo "gemset.nix written, reload the shell"
+              bundle lock && bundix && git add -N Gemfile Gemfile.lock gemset.nix && echo "gemset.nix written, reload the shell"
             fi
           '';
         }
