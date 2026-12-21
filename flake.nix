@@ -80,21 +80,22 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # disko: declarative disk layout 💽 !!
+    # disko: a declarative disk layout for nix 💽 !!
     disko = {
       url = "github:nix-community/disko/latest";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # sops: secrets 🤫 !!
+    # sops: manage your secrets with nix 🤫 !!
     sops-nix = {
       url = "github:Mic92/sops-nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # productivity
-    matui.url = "github:pkulak/matui"; # matrix tui client
+    # misc
+    matui.url = "github:pkulak/matui"; # matui: a matrix tui client
     toofan = {
+      # toofan: a tui to test your typing speed ⌨️ !!
       url = "github:vyrx-dev/toofan";
       inputs.nixpkgs.follows = "nixpkgs";
     };
@@ -107,8 +108,8 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
+    # cromite: chromium based browser (for when i need it)
     cromite = {
-      # chromium based browser (for when i need it)
       url = "github:Impqxr/cromite-nix-flake";
       inputs.nixpkgs.follows = "nixpkgs";
     };

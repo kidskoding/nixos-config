@@ -70,6 +70,7 @@ in {
     gum
     myx
     pastel
+    pre-commit
     presenterm
     tickrs
     timr-tui
