@@ -108,11 +108,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
     };
-    # cromite: chromium based browser (for when i need it)
-    cromite = {
-      url = "github:Impqxr/cromite-nix-flake";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
     browseros-ai = {
       url = "github:Hill-Brandon-M/browseros-ai";
     };

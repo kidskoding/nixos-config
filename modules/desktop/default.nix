@@ -40,6 +40,7 @@
 
       # applications
       anki
+      brave
       doxygen_gui
       kdePackages.kdenlive
       obsidian
@@ -99,8 +100,6 @@
 
       # wordcraft: a Microsoft Word clone written in Rust 🦀 !!
       (craft "wordcraft")
-
-      inputs.cromite.packages.${system}.default
     ];
   };
 }
