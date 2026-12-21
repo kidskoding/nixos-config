@@ -38,10 +38,11 @@
       # crush: charmbracelet's glamourous ai coding agent 💖 !!
       # inputs.llm-agents.packages.${system}.crush
 
-      # cursor-agent: cursor/spacexai's coding agent cli 🖱️ !!
-      inputs.llm-agents.packages.${system}.cursor-agent
+      # cursor-agent: cursor's coding agent cli 🖱️ !!
+      # NOTE: THIS IS NOW DEPRECATED FOLLOWING SPACEXSI's ACQUISITION OF CURSOR, WHERE IT HAS BEEN TRANSITIONED INTO GROK BUILD CLI
+      # inputs.llm-agents.packages.${system}.cursor-agent
 
-      # grok: spacexai's/xai's coding agent cli 🧠 !!
+      # grok build: spacexsi's coding agent cli 🧠 (formerly cursor agent cli)!!
       inputs.llm-agents.packages.${system}.grok
 
       # junie: jetbrains's ai coding agent cli 🧩 !!
