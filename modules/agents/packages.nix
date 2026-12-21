@@ -46,6 +46,9 @@
       # grok build: spacexsi's coding agent cli 🧠 (formerly cursor agent cli)!!
       inputs.llm-agents.packages.${system}.grok
 
+      # devin: cognition's autonomous software engineer !!
+      devin-cli
+
       # junie: jetbrains's ai coding agent cli 🧩 !!
       # inputs.llm-agents.packages.${system}.junie
 
