@@ -41,6 +41,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # bun: prebuilt from upstream releases 🥟 !!
+    nix-bun = {
+      url = "github:ryoppippi/nix-bun";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # vite-plus
     nix-vite-plus = {
       url = "github:ryoppippi/nix-vite-plus";

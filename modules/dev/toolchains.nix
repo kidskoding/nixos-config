@@ -50,7 +50,7 @@
       scala_3
 
       # web / javascript / typescript 🌐 !!
-      bun
+      inputs.nix-bun.packages.${system}.default
       nodejs
       pnpm
       typescript
