@@ -143,6 +143,7 @@
       };
     };
 
+    catppuccin.zed.italics = false;
     catppuccin.zed.icons.enable = false;
     stylix.targets.zed = {
       colors.enable = false;

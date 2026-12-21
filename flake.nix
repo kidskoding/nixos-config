@@ -41,13 +41,13 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # bun: prebuilt from upstream releases 🥟 !!
+    # nix-bun: bun packaged as a nix flake, prebuilt from upstream releases 🥟 !!
     nix-bun = {
       url = "github:ryoppippi/nix-bun";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # vite-plus
+    # nix-vite-plus: vite-plus packaged as a nix flake, prebuilt from upstream releases ⚡ !!
     nix-vite-plus = {
       url = "github:ryoppippi/nix-vite-plus";
       inputs.nixpkgs.follows = "nixpkgs";
@@ -56,11 +56,13 @@
     # niri: an amazing 1D scrolling compositor for wayland 📜 !!
     niri.url = "github:sodiboo/niri-flake";
 
-    # noctalia: the noctalia family 🌙 !!
+    # noctalia: a desktop shell for Wayland wms (window managers) 🌙 !!
     noctalia = {
       url = "github:kidskoding/noctalia";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    # noctalia greeter: a minimal Wayland login screen for greetd) 🌙 !!
     noctalia-greeter = {
       url = "github:noctalia-dev/noctalia-greeter";
       inputs.nixpkgs.follows = "nixpkgs";
