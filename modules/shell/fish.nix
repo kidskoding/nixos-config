@@ -110,7 +110,6 @@
         tb = "nc termbin.com 9999";
 
         # other
-        agent = "cursor-agent";
         cat = "bat";
         dua = "dua interactive";
         ff = "fastfetch";
