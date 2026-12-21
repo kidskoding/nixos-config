@@ -39,9 +39,10 @@
       # inputs.llm-agents.packages.${system}.crush
 
       # cursor-agent: cursor's coding agent cli 🖱️ !!
-      # NOTE: THIS IS NOW DEPRECATED FOLLOWING SPACEXSI's ACQUISITION OF CURSOR, WHERE IT HAS BEEN TRANSITIONED INTO GROK BUILD CLI
+      # NOTE: THIS IS NOW DEPRECATED FOLLOWING SPACEXSI's ACQUISITION OF CURSOR: TRANSITIONED INTO GROK BUILD CLI, SO USE THAT INPUT INSTEAD!
+      #
       # inputs.llm-agents.packages.${system}.cursor-agent
-
+      #
       # grok build: spacexsi's coding agent cli 🧠 (formerly cursor agent cli)!!
       inputs.llm-agents.packages.${system}.grok
 
