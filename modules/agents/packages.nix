@@ -27,13 +27,13 @@
       # coding agents (used within llm-agents package!)
 
       # coco: snowflake's cortex code cli ❄️ !!
-      # inputs.llm-agents.packages.${system}.coco
+      inputs.llm-agents.packages.${system}.coco
 
       # copilot-cli: github's copilot cli ✈️ !!
       inputs.llm-agents.packages.${system}.copilot-cli
 
       # cline: an autonomous coding agent cli 🤖 !!
-      # inputs.llm-agents.packages.${system}.cline
+      inputs.llm-agents.packages.${system}.cline
 
       # crush: charmbracelet's glamourous ai coding agent 💖 !!
       # inputs.llm-agents.packages.${system}.crush
