@@ -100,12 +100,6 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
-    # browsers
-    browseros = {
-      url = "github:imxade/browseros-nix";
-      inputs.nixpkgs.follows = "nixpkgs";
-    };
-
     # zen: a calm gecko/firefox based web browser 🪷 !!
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";

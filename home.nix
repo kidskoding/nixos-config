@@ -67,6 +67,7 @@ in {
     # tui / cli tools 🖥️ !!
     basalt
     dua
+    figlet
     gum
     myx
     pastel

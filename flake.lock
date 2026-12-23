@@ -119,26 +119,6 @@
         "type": "github"
       }
     },
-    "browseros": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1796170670,
-        "narHash": "sha256-LjdSJ3FmxR8OD05Hq0hxug3PqFUWbWiQSjQxHRdT2ik=",
-        "owner": "imxade",
-        "repo": "browseros-nix",
-        "rev": "6f2a7d6aef603c64f8ce1ff3fe436715ba1db34e",
-        "type": "github"
-      },
-      "original": {
-        "owner": "imxade",
-        "repo": "browseros-nix",
-        "type": "github"
-      }
-    },
     "bun2nix": {
       "inputs": {
         "flake-parts": [
@@ -810,7 +790,6 @@
         "aoc-cli": "aoc-cli",
         "aoc-tui": "aoc-tui",
         "artcraft-nix": "artcraft-nix",
-        "browseros": "browseros",
         "catppuccin": "catppuccin",
         "delta": "delta",
         "disko": "disko",

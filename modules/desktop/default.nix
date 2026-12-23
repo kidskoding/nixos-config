@@ -38,7 +38,6 @@
 
       # applications
       anki
-      brave
       doxygen_gui
       kdePackages.kdenlive
       obsidian
