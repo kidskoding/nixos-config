@@ -227,6 +227,9 @@
 
     # fixes java app scaling/rendering on wayland!
     _JAVA_AWT_WM_NONREPARENTING = "1";
+
+    # uv-managed pythons look for /etc/ssl/cert.pem, which NixOS does not create due to its inherent nature of how it functions as an operating system
+    SSL_CERT_FILE = "/etc/ssl/certs/ca-certificates.crt";
   };
 
   systemd.globalEnvironment = {
