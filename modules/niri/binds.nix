@@ -1,5 +1,5 @@
 {...}: {
-  flake.homeModules.niri = {...}: let
+  flake.homeModules.niri = {pkgs, ...}: let
     terminal = "ghostty";
     fileManager = [terminal "-e" "yazi"];
     noctalia = c:
@@ -32,6 +32,22 @@
         # apps and panels
         "Mod+Return".action.spawn = terminal;
         "Mod+E".action.spawn = fileManager;
+        "Mod+V" = {
+          repeat = false;
+          action.spawn = [
+            "${pkgs.glib.bin}/bin/gdbus"
+            "call"
+            "--session"
+            "--timeout"
+            "2"
+            "--dest"
+            "ai.wispr.Flow"
+            "--object-path"
+            "/ai/wispr/Flow"
+            "--method"
+            "ai.wispr.Flow.Dictation.Toggle"
+          ];
+        };
         "Mod+D".action.spawn = noctalia [
           "panel-toggle"
           "launcher"

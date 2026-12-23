@@ -18,8 +18,6 @@
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {
-        # "application/pdf" = "org.pwmt.zathura-pdf-mupdf.desktop";
-        "application/pdf" = "zen-beta.desktop";
         "inode/directory" = "yazi.desktop";
         "image/png" = "qimgv.desktop";
         "image/jpeg" = "qimgv.desktop";
@@ -53,7 +51,6 @@
       zathura
       zoom-us
 
-      inputs.browseros-ai.packages.${system}.default
       inputs.llm-agents.packages.${system}.claude-desktop
 
       # orca: a wonderful ade for working with many coding agents 🐋 !!

@@ -101,15 +101,16 @@
     };
 
     # browsers
-    #
+    browseros = {
+      url = "github:imxade/browseros-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # zen: a calm gecko/firefox based web browser 🪷 !!
     zen-browser = {
       url = "github:0xc000022070/zen-browser-flake";
       inputs.nixpkgs.follows = "nixpkgs";
       inputs.home-manager.follows = "home-manager";
-    };
-    browseros-ai = {
-      url = "github:Hill-Brandon-M/browseros-ai";
     };
 
     # artcraft: rust clones of the original creative/office apps from adobe 🎨 !!
