@@ -18,7 +18,7 @@
     xdg.mimeApps = {
       enable = true;
       defaultApplications = {
-        "inode/directory" = "yazi.desktop";
+        "inode/directory" = "org.gnome.Nautilus.desktop";
         "image/png" = "qimgv.desktop";
         "image/jpeg" = "qimgv.desktop";
         "image/gif" = "qimgv.desktop";

@@ -1,7 +1,7 @@
 {...}: {
   flake.homeModules.niri = {pkgs, ...}: let
     terminal = "ghostty";
-    fileManager = [terminal "-e" "yazi"];
+    fileManager = ["nautilus"];
     noctalia = c:
       [
         "noctalia"
