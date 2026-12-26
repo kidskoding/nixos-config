@@ -35,6 +35,11 @@
       dolphin-emu
       heroic
       lutris
+
+      # game dev
+      godot-mono
     ];
+
+    xdg.dataFile."godot/export_templates".source = "${pkgs.godotPackages.export-templates-mono-bin}/share/godot/export_templates";
   };
 }
