@@ -785,22 +785,6 @@
         "type": "github"
       }
     },
-    "polars-cli": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1798272050,
-        "narHash": "sha256-beJNopK9xTQal92ev8UXoLdUYVf1ktZW7w8bwyb5OF8=",
-        "owner": "pola-rs",
-        "repo": "polars",
-        "rev": "ec8d29d118c7e6987139906bf83c0227df1278d8",
-        "type": "github"
-      },
-      "original": {
-        "owner": "pola-rs",
-        "repo": "polars",
-        "type": "github"
-      }
-    },
     "root": {
       "inputs": {
         "aoc-cli": "aoc-cli",
@@ -822,7 +806,6 @@
         "nixpkgs": "nixpkgs_5",
         "noctalia": "noctalia",
         "noctalia-greeter": "noctalia-greeter",
-        "polars-cli": "polars-cli",
         "sops-nix": "sops-nix",
         "stylix": "stylix",
         "toofan": "toofan",

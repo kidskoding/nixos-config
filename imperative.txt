@@ -1,0 +1,8 @@
+- cursor-agent
+- genie
+- wispr-flow
+- browseros neo
+- zed flow icons (premium): run `flow-icons-zed`, then in zed `zed: install dev extension` on ~/.local/share/flow-icons-zed
+- steam games: Database Detective, Geometry Dash, Hollow Knight Silksong, The Farmer Was Replaced
+- ai stuff (skills, plugins, mcp servers, cli tools): https://github.com/kidskoding/dotagents
+- polars cli via uv
