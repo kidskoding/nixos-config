@@ -53,6 +53,12 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
+    # polars-cli: run SQL queries directly against data files using the polars query engine 🐻‍❄️ !!
+    polars-cli = {
+      url = "github:pola-rs/polars";
+      flake = false;
+    };
+
     # niri: an amazing 1D scrolling compositor for wayland 📜 !!
     niri.url = "github:sodiboo/niri-flake";
 
