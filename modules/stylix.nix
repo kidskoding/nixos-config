@@ -31,6 +31,7 @@
         base0F = "#f0c6c6";
       };
       polarity = "dark";
+      targets.chromium.enable = false;
 
       fonts = {
         monospace = lib.mkDefault {
