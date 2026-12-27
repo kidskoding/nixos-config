@@ -79,8 +79,7 @@
       jupyter
 
       # ruby 💎 !!
-      ruby
-      rubocop
+      ruby_4_0
 
       # rust 🦀 !! (nightly toolchain via fenix)
       (inputs.fenix.packages.${system}.latest.withComponents [

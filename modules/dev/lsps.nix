@@ -30,7 +30,7 @@
       omnisharp-roslyn # omnisharp-roslyn: c#
       postgres-language-server # postgres-language-server: postgres sql
       protols # protols: protobuf (.proto)
-      ruby-lsp # ruby-lsp: ruby
+      rubyPackages_4_0.ruby-lsp # ruby-lsp: ruby
       sourcekit-lsp # sourcekit-lsp: swift
       sqls # sqls: sql
       syntaqlite # syntaqlite: sqlite sql

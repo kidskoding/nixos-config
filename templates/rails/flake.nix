@@ -13,7 +13,7 @@
   } @ inputs: let
     system = "x86_64-linux";
     pkgs = nixpkgs.legacyPackages.${system};
-    ruby = pkgs.ruby_3_4;
+    ruby = pkgs.ruby_4_0;
 
     # bundix turns Gemfile.lock into gemset.nix; bundlerEnv builds every gem
     # from it in the nix sandbox, so `bundle install` never runs here
