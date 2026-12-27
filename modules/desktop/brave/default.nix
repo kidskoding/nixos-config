@@ -23,7 +23,7 @@
     ] (_: "brave-browser.desktop");
 
     xdg.configFile."BraveSoftware/Brave-Browser/zen-essentials.json".text =
-      builtins.toJSON config.programs.zen-browser.profiles.default.pins;
+      builtins.readFile ./essentials.json;
 
     home.activation.braveBookmarks = lib.hm.dag.entryAfter ["linkGeneration"] ''
       run ${pkgs.python3}/bin/python3 ${./bookmarks.py} "${config.xdg.configHome}/BraveSoftware/Brave-Browser"
