@@ -8,6 +8,7 @@
         term = "xterm-256color";
 
         font-feature = ["-calt" "-liga" "-dlig"];
+        font-codepoint-map = "U+F0C8=JetBrainsMono Nerd Font";
 
         background-blur = false;
 
