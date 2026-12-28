@@ -97,6 +97,7 @@
       cargo-binstall # cargo-binstall: installs prebuilt crate binaries instead of compiling them from source
       cargo-cache # cargo-cache: shows and trims ~/.cargo cache size
       cargo-chef # cargo-chef: caches dependency builds in docker
+      cargo-dist # cargo-dist: 📦 shippable application packaging
       cargo-flamegraph # cargo-flamegraph: profiles a binary into a flamegraph
       cargo-generate # cargo-generate: new project from a git template
       cargo-info # cargo-info: shows crate info from crates.io

@@ -6,3 +6,4 @@
 - steam games: Database Detective, Geometry Dash, Hollow Knight Silksong, The Farmer Was Replaced
 - ai stuff (skills, plugins, mcp servers, cli tools): https://github.com/kidskoding/dotagents
 - polars cli via uv
+- orca cli skill (via orca desktop app)
