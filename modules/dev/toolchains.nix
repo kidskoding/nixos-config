@@ -9,6 +9,8 @@
     };
 
     home.packages = with pkgs; [
+      inputs.blood-nix.packages.${system}.default # blood 🩸 !!
+
       # c / c++ ⚙️ !!
       bear # bear: records a build into compile_commands.json for clangd
       (lib.hiPrio clang-tools) # clang-tools: clangd language server, clang-format and clang-tidy
