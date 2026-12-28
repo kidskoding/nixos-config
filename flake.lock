@@ -119,6 +119,26 @@
         "type": "github"
       }
     },
+    "blood-nix": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1798405436,
+        "narHash": "sha256-Pn6VP3MAGnpnaXUaOhYVxJv5aDk+7TMwEFPqbjku1Es=",
+        "owner": "grisetio",
+        "repo": "blood-nix",
+        "rev": "de6fe54b484a098be4a10147310fe958591a29f4",
+        "type": "github"
+      },
+      "original": {
+        "owner": "grisetio",
+        "repo": "blood-nix",
+        "type": "github"
+      }
+    },
     "bun2nix": {
       "inputs": {
         "flake-parts": [
@@ -790,6 +810,7 @@
         "aoc-cli": "aoc-cli",
         "aoc-tui": "aoc-tui",
         "artcraft-nix": "artcraft-nix",
+        "blood-nix": "blood-nix",
         "catppuccin": "catppuccin",
         "delta": "delta",
         "disko": "disko",
