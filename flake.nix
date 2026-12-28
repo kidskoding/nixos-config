@@ -35,6 +35,12 @@
     # neovim nightly  !!
     neovim-nightly-overlay.url = "github:nix-community/neovim-nightly-overlay";
 
+    # blood: a stupidly fast language for building anything 🩸 !!
+    blood-nix = {
+      url = "github:grisetio/blood-nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
+
     # rust nightly 🦀 !!
     fenix = {
       url = "github:nix-community/fenix";
