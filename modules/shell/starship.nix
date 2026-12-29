@@ -7,7 +7,7 @@
       presets = ["bracketed-segments"];
 
       settings = {
-        format = "$os$username$hostname$directory$git_branch$git_commit$git_state$git_status(via $c$cpp$golang$java$lua$nodejs$python$rust$nix_shell\${custom.make} )$all";
+        format = "$os$username$hostname$directory$git_branch$git_commit$git_state$git_status(is $package )(via $bun$c$cpp$golang$java$lua$nodejs$python$rust$nix_shell\${custom.make} )$all";
         battery.disabled = true;
 
         character = {
