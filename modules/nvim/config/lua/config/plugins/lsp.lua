@@ -36,7 +36,6 @@ vim.lsp.config("sourcekit", { filetypes = { "swift" } })
 -- rust_analyzer is handled by rustaceanvim
 vim.lsp.enable({
   "clangd",
-  "copilot",
   "cssls",
   "dockerls",
   "elmls",
