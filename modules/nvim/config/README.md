@@ -28,6 +28,7 @@ you'll need:
 - `gh` (GitHub CLI): browse GitHub issues and pull requests
 - `bacon`: run ([bacon](https://github.com/canop/bacon)) directly inside neovim with `<leader>rb`
 - `claude`: use Claude Code inside neovim (via claudecode.nvim)
+- `copilot-language-server`: get suggestions for your next edit from GitHub Copilot
 - `tinymist` and `websocat`: preview typst documents live!
 
 update plugins with `:packupdate`, then commit `nvim-pack-lock.json` !!

@@ -1,6 +1,6 @@
 local workspaces = vim.tbl_filter(
   function(ws) return vim.fn.isdirectory(vim.fn.expand(ws.path)) == 1 end,
-  { { name = "vault", path = "~/Obsidian Vault" } }
+  { { name = "vault", path = "~/vaults" } }
 )
 
 if #workspaces == 0 then return end

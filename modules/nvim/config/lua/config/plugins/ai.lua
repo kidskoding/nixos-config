@@ -8,7 +8,6 @@ require("claudecode").setup({
 })
 
 require("sidekick").setup({
-  nes = { enabled = false },
   cli = {
     win = { split = { width = 0.3 } },
     tools = { agy = { cmd = { "agy" }, is_proc = "\\<agy" } },
@@ -24,5 +23,8 @@ map("<leader>ay", "ClaudeCodeDiffAccept", "accept claude code diff")
 map("<leader>an", "ClaudeCodeDiffDeny", "deny claude code diff")
 vim.keymap.set("v", "<leader>as", "<cmd>ClaudeCodeSend<CR>", { desc = "send selection to claude code" })
 
+vim.keymap.set("n", "<Tab>", function()
+  if not require("sidekick").nes_jump_or_apply() then return "<Tab>" end
+end, { expr = true, desc = "jump to or apply edit suggestion" })
 vim.keymap.set("n", "<leader>at", function() sidekick_cli.toggle() end, { desc = "toggle agent cli" })
 vim.keymap.set("n", "<leader>ad", function() sidekick_cli.close() end, { desc = "detach agent cli session" })
