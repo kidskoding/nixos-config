@@ -3,8 +3,15 @@
 
 set -euo pipefail
 
-DEV=$(git -C "$(dirname "$0")" rev-parse --show-toplevel)
+DEV=$(git rev-parse --show-toplevel)
 MAIN="${FLAKE_DIR:-$HOME/nixos}"
+
+common() { git -C "$1" rev-parse --path-format=absolute --git-common-dir; }
+
+if [ "$DEV" = "$MAIN" ] || [ "$(common "$DEV")" != "$(common "$MAIN")" ]; then
+    echo "run this from a worktree of $MAIN."
+    exit 1
+fi
 
 if [ "$(git -C "$MAIN" branch --show-current)" != master ] || [ -n "$(git -C "$MAIN" status --porcelain)" ]; then
     echo "$MAIN must be on master with nothing uncommitted."
