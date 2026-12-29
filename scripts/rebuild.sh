@@ -10,7 +10,7 @@ FLAKE_DIR="${FLAKE_DIR:-$HOME/nixos}"
 
 cd "$FLAKE_DIR"
 
-# flakes only see files that git knows about, so stage everything first!
+# flakes only see files that git knows about, so stage everything first !!
 git add -A
 
 if git diff --cached --quiet; then
