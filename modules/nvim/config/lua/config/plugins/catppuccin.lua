@@ -4,6 +4,7 @@ local p = require("catppuccin.palettes").get_palette(flavor)
 require("catppuccin").setup({
   flavour = flavor,
   no_italic = true,
+  term_colors = true,
 
   custom_highlights = function(c)
     return {
