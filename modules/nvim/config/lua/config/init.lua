@@ -1,4 +1,5 @@
 require("config.options")
+require("config.pack")
 require("config.plugins.catppuccin")
 require("config.plugins.ui")
 require("config.plugins.lsp")
