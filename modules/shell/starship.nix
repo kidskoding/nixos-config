@@ -38,35 +38,22 @@
           read_only = "󰌾";
         };
 
-        gcloud = {
-          disabled = true;
-          symbol = "  ";
-        };
         aws.symbol = " ";
         azure = {
           disabled = false;
           symbol = " ";
         };
-
         buf.symbol = " ";
         bun.symbol = " ";
-        c.symbol = " ";
-
-        c.detect_extensions = ["c"];
-
+        c = {
+          symbol = " ";
+          detect_extensions = ["c"];
+        };
         cpp = {
           disabled = false;
           symbol = " ";
           detect_files = ["compile_commands.json"];
         };
-
-        custom.make = {
-          detect_files = ["Makefile" "makefile" "GNUmakefile"];
-          command = "make --version | head -n1 | cut -d' ' -f3";
-          symbol = " ";
-          format = "via [$symbol(v$output )]($style)";
-        };
-
         cmake.symbol = " ";
         conda.symbol = " ";
         crystal.symbol = " ";
@@ -77,6 +64,10 @@
         elm.symbol = " ";
         fennel.symbol = " ";
         fossil_branch.symbol = " ";
+        gcloud = {
+          disabled = true;
+          symbol = " ";
+        };
         git_branch.symbol = " ";
         git_commit.tag_symbol = "  ";
         golang.symbol = " ";
@@ -88,6 +79,12 @@
         julia.symbol = " ";
         kotlin.symbol = " ";
         lua.symbol = " ";
+        custom.make = {
+          detect_files = ["Makefile" "makefile" "GNUmakefile"];
+          command = "make --version | head -n1 | cut -d' ' -f3";
+          symbol = " ";
+          format = "via [$symbol(v$output )]($style)";
+        };
         memory_usage.symbol = "󰍛 ";
         meson.symbol = "󰔷 ";
         nim.symbol = "󰆥 ";
