@@ -8,12 +8,8 @@
     link = config.lib.file.mkOutOfStoreSymlink;
     system = pkgs.stdenv.hostPlatform.system;
     nightly = inputs.neovim-nightly-overlay.packages.${system}.default;
-    neovim = pkgs.wrapNeovimUnstable (nightly // {inherit (pkgs.neovim-unwrapped) lua;}) {
-      plugins = import ./config/plugins.nix pkgs.vimPlugins;
-      wrapRc = false;
-    };
   in {
-    home.packages = [neovim];
+    home.packages = [nightly];
 
     xdg.configFile."nvim".source = link dir;
 

@@ -21,8 +21,8 @@ fi
 echo "formatting to enforce ci"
 alejandra -q .
 (cd modules/nvim/config && stylua .)
-git add -A
 
+git add -A
 git --no-pager diff --cached --stat
 DFT_DISPLAY=inline git --no-pager diff --cached
 
