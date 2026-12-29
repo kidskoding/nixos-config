@@ -4,9 +4,10 @@
 
     programs.starship = {
       enable = true;
+      presets = ["bracketed-segments"];
 
       settings = {
-        format = "$os$all";
+        format = "$os$username$hostname$directory$git_branch$git_commit$git_state$git_status(via $c$cpp$golang$java$lua$nodejs$python$rust$nix_shell\${custom.make} )$all";
         battery.disabled = true;
 
         character = {
@@ -68,7 +69,14 @@
           disabled = true;
           symbol = " ";
         };
-        git_branch.symbol = " ";
+        git_branch = {
+          symbol = " ";
+          format = "on [$symbol$branch(:$remote_branch)]($style) ";
+        };
+        git_commit.format = "[\\($hash$tag\\)]($style) ";
+        git_state.format = "\\([$state( $progress_current/$progress_total)]($style)\\) ";
+        git_status.format = "([\\[$all_status$ahead_behind\\]]($style) )";
+        cmd_duration.format = "took [$duration]($style) ";
         git_commit.tag_symbol = "  ";
         golang.symbol = " ";
         guix_shell.symbol = " ";
@@ -83,7 +91,7 @@
           detect_files = ["Makefile" "makefile" "GNUmakefile"];
           command = "make --version | head -n1 | cut -d' ' -f3";
           symbol = " ";
-          format = "via [$symbol(v$output )]($style)";
+          format = "\\[[$symbol(v$output)]($style)\\]";
         };
         memory_usage.symbol = "󰍛 ";
         meson.symbol = "󰔷 ";
