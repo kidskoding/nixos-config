@@ -4,6 +4,7 @@
       astro-language-server # astro-language-server: astro
       autotools-language-server # autotools-language-server: autoconf, automake and makefiles
       color-lsp # color-lsp: shows color swatches for hex / rgb / hsl codes in any file
+      copilot-language-server # copilot-language-server: copilot edit suggestions
       docker-compose-language-service # docker-compose-language-service: docker compose files
       dockerfile-language-server # dockerfile-language-server: dockerfiles
       elmPackages.elm-language-server # elm-language-server: elm
