@@ -69,6 +69,7 @@ in {
     dua
     figlet
     gum
+    mdbook
     myx
     pastel
     pre-commit

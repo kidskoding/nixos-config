@@ -9,7 +9,6 @@ pinned = [
   "vesktop",
   "orca-ide",
   "yazi",
-  "org.neovim.nvim",
   "neovide",
   "org.kde.kdenlive",
   "org.prismlauncher.PrismLauncher",
